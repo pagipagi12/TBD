@@ -1,0 +1,1232 @@
+2025-07-17 14:31:11 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-07-17 14:38:32 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-07-17 14:38:33 - Player outside state 543 triggered: player_id=116205165 player_name=Clary�25 state=786
+2025-07-17 17:49:36 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-07-17 17:49:37 - Player outside state 543 triggered: player_id=116205165 player_name=Clary�25 state=786
+2025-07-17 17:49:37 - Player outside state 543 triggered: player_id=415238120 player_name=Paleta state=786
+2025-07-17 17:49:37 - Player outside state 543 triggered: player_id=450136265 player_name=chorizo state=786
+2025-07-18 16:30:59 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-07-18 16:31:01 - Player outside state 543 triggered: player_id=104578897 player_name=VOCALES state=786
+2025-07-18 16:31:01 - Player outside state 543 triggered: player_id=116205165 player_name=Clary�25 state=786
+2025-07-18 16:31:01 - Player outside state 543 triggered: player_id=415238120 player_name=Paleta state=786
+2025-07-18 16:31:01 - Player outside state 543 triggered: player_id=450136265 player_name=chorizo state=786
+2025-07-18 16:47:49 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-07-18 16:47:51 - Player outside state 543 triggered: player_id=104578897 player_name=VOCALES state=786
+2025-07-18 16:47:51 - Player outside state 543 triggered: player_id=116205165 player_name=Clary�25 state=786
+2025-07-18 16:47:51 - Player outside state 543 triggered: player_id=415238120 player_name=Paleta state=786
+2025-07-18 16:47:51 - Player outside state 543 triggered: player_id=450136265 player_name=chorizo state=786
+2025-07-18 17:11:27 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-07-18 17:11:28 - Player Data Updated triggered: player_id=450136265 old_name=ZaMu new_name=chorizo old_state=786 new_state=786 old_furnance_level=15 new_furnance_level=15
+2025-07-18 17:25:19 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-07-18 17:25:37 - PLAYER_DATA_ERROR triggered: error=Invalid response data format for player ID 14796074 player_id=14796074
+2025-07-18 17:25:37 - PLAYER_DATA_ERROR triggered: error=Invalid response data format for player ID 14796074 player_id=14796074
+2025-07-18 17:25:37 - PLAYER_DATA_ERROR triggered: error=Invalid response data format for player ID 14796074 player_id=14796074
+2025-07-18 17:25:37 - PLAYER_DATA_ERROR triggered: error=Invalid response data format for player ID 14796074 player_id=14796074
+2025-07-18 17:25:38 - PLAYER_DATA_ERROR triggered: error=Invalid response data format for player ID 14796074 player_id=14796074
+2025-07-18 17:25:38 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 14796074. Last error: Invalid response data format for player ID 14796074 player_id=14796074
+2025-07-18 17:33:58 - PLAYER_DATA_ERROR triggered: error=Invalid response data format for player ID /119343790 player_id=/119343790
+2025-07-18 17:33:58 - PLAYER_DATA_ERROR triggered: error=Invalid response data format for player ID /119343790 player_id=/119343790
+2025-07-18 17:33:58 - PLAYER_DATA_ERROR triggered: error=Invalid response data format for player ID /119343790 player_id=/119343790
+2025-07-18 17:33:58 - PLAYER_DATA_ERROR triggered: error=Invalid response data format for player ID /119343790 player_id=/119343790
+2025-07-18 17:33:59 - PLAYER_DATA_ERROR triggered: error=Invalid response data format for player ID /119343790 player_id=/119343790
+2025-07-18 17:33:59 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID /119343790. Last error: Invalid response data format for player ID /119343790 player_id=/119343790
+2025-07-18 17:34:38 - PLAYER_DATA_ERROR triggered: error=Invalid response data format for player ID 1030716267 player_id=1030716267
+2025-07-18 17:34:39 - PLAYER_DATA_ERROR triggered: error=Invalid response data format for player ID 1030716267 player_id=1030716267
+2025-07-18 17:34:39 - PLAYER_DATA_ERROR triggered: error=Invalid response data format for player ID 1030716267 player_id=1030716267
+2025-07-18 17:34:39 - PLAYER_DATA_ERROR triggered: error=Invalid response data format for player ID 1030716267 player_id=1030716267
+2025-07-18 17:34:39 - PLAYER_DATA_ERROR triggered: error=Invalid response data format for player ID 1030716267 player_id=1030716267
+2025-07-18 17:34:39 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 1030716267. Last error: Invalid response data format for player ID 1030716267 player_id=1030716267
+2025-07-18 17:48:54 - PLAYER_DATA_ERROR triggered: error=Invalid response data format for player ID 133350675 player_id=133350675
+2025-07-18 17:48:55 - PLAYER_DATA_ERROR triggered: error=Invalid response data format for player ID 133350675 player_id=133350675
+2025-07-18 17:48:55 - PLAYER_DATA_ERROR triggered: error=Invalid response data format for player ID 133350675 player_id=133350675
+2025-07-18 17:48:55 - PLAYER_DATA_ERROR triggered: error=Invalid response data format for player ID 133350675 player_id=133350675
+2025-07-18 17:48:55 - PLAYER_DATA_ERROR triggered: error=Invalid response data format for player ID 133350675 player_id=133350675
+2025-07-18 17:48:55 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 133350675. Last error: Invalid response data format for player ID 133350675 player_id=133350675
+2025-07-18 17:49:11 - PLAYER_DATA_ERROR triggered: error=Invalid response data format for player ID 1133550675 player_id=1133550675
+2025-07-18 17:49:11 - PLAYER_DATA_ERROR triggered: error=Invalid response data format for player ID 1133550675 player_id=1133550675
+2025-07-18 17:49:11 - PLAYER_DATA_ERROR triggered: error=Invalid response data format for player ID 1133550675 player_id=1133550675
+2025-07-18 17:49:11 - PLAYER_DATA_ERROR triggered: error=Invalid response data format for player ID 1133550675 player_id=1133550675
+2025-07-18 17:49:12 - PLAYER_DATA_ERROR triggered: error=Invalid response data format for player ID 1133550675 player_id=1133550675
+2025-07-18 17:49:12 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 1133550675. Last error: Invalid response data format for player ID 1133550675 player_id=1133550675
+2025-07-18 17:59:48 - PLAYER_DATA_ERROR triggered: error=Invalid response data format for player ID 1150455585 player_id=1150455585
+2025-07-18 17:59:48 - PLAYER_DATA_ERROR triggered: error=Invalid response data format for player ID 1150455585 player_id=1150455585
+2025-07-18 17:59:48 - PLAYER_DATA_ERROR triggered: error=Invalid response data format for player ID 1150455585 player_id=1150455585
+2025-07-18 17:59:48 - PLAYER_DATA_ERROR triggered: error=Invalid response data format for player ID 1150455585 player_id=1150455585
+2025-07-18 17:59:49 - PLAYER_DATA_ERROR triggered: error=Invalid response data format for player ID 1150455585 player_id=1150455585
+2025-07-18 17:59:49 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 1150455585. Last error: Invalid response data format for player ID 1150455585 player_id=1150455585
+2025-07-18 19:31:03 - PLAYER_DATA_ERROR triggered: error=Invalid response data format for player ID HomeMouse player_id=HomeMouse
+2025-07-18 19:31:03 - PLAYER_DATA_ERROR triggered: error=Invalid response data format for player ID HomeMouse player_id=HomeMouse
+2025-07-18 19:31:04 - PLAYER_DATA_ERROR triggered: error=Invalid response data format for player ID HomeMouse player_id=HomeMouse
+2025-07-18 19:31:04 - PLAYER_DATA_ERROR triggered: error=Invalid response data format for player ID HomeMouse player_id=HomeMouse
+2025-07-18 19:31:04 - PLAYER_DATA_ERROR triggered: error=Invalid response data format for player ID HomeMouse player_id=HomeMouse
+2025-07-18 19:31:04 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID HomeMouse. Last error: Invalid response data format for player ID HomeMouse player_id=HomeMouse
+2025-07-18 19:39:54 - RATE_LIMIT triggered: player_id=102334188 retry_after=9 attempt=1
+2025-07-18 19:40:58 - RATE_LIMIT triggered: player_id=105824288 retry_after=6 attempt=1
+2025-07-18 19:41:56 - RATE_LIMIT triggered: player_id=113825497 retry_after=8 attempt=1
+2025-07-18 19:42:56 - RATE_LIMIT triggered: player_id=115045585 retry_after=10 attempt=1
+2025-07-18 19:43:58 - RATE_LIMIT triggered: player_id=116324053 retry_after=8 attempt=1
+2025-07-18 19:44:55 - RATE_LIMIT triggered: player_id=117299074 retry_after=11 attempt=1
+2025-07-18 19:46:00 - RATE_LIMIT triggered: player_id=134895827 retry_after=8 attempt=1
+2025-07-18 20:16:35 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-07-18 20:16:42 - RATE_LIMIT triggered: player_id=111045896 retry_after=55 attempt=1
+2025-07-18 20:17:39 - Player Data Updated triggered: player_id=114071735 old_name=TheeHunter new_name=TheeHunter old_state=786 new_state=786 old_furnance_level=56 new_furnance_level=58
+2025-07-18 20:17:42 - RATE_LIMIT triggered: player_id=115451564 retry_after=55 attempt=1
+2025-07-18 20:18:43 - RATE_LIMIT triggered: player_id=130474399 retry_after=55 attempt=1
+2025-07-19 09:08:56 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-07-19 09:09:04 - RATE_LIMIT triggered: player_id=111045896 retry_after=55 attempt=1
+2025-07-19 09:10:05 - RATE_LIMIT triggered: player_id=115451564 retry_after=55 attempt=1
+2025-07-19 09:11:07 - RATE_LIMIT triggered: player_id=130474399 retry_after=54 attempt=1
+2025-07-19 09:12:03 - Player Data Updated triggered: player_id=415238120 old_name=Paleta new_name=Paleta old_state=786 new_state=786 old_furnance_level=23 new_furnance_level=24
+2025-07-19 12:38:26 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-07-19 12:38:28 - Player Data Updated triggered: player_id=101481094 old_name=STiTcH new_name=CeloviC7 old_state=786 new_state=786 old_furnance_level=60 new_furnance_level=60
+2025-07-19 12:38:32 - RATE_LIMIT triggered: player_id=111045896 retry_after=55 attempt=1
+2025-07-19 12:39:33 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 111045896:  player_id=111045896
+2025-07-19 12:39:39 - RATE_LIMIT triggered: player_id=115415930 retry_after=49 attempt=1
+2025-07-19 12:40:32 - Player Data Updated triggered: player_id=117266386 old_name=GoddessofChaos new_name=CruellaDeVille old_state=786 new_state=786 old_furnance_level=65 new_furnance_level=65
+2025-07-19 12:40:34 - RATE_LIMIT triggered: player_id=125986570 retry_after=54 attempt=1
+2025-07-19 13:51:52 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-07-19 13:51:59 - RATE_LIMIT triggered: player_id=111045896 retry_after=55 attempt=1
+2025-07-19 14:47:15 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-07-19 14:47:21 - RATE_LIMIT triggered: player_id=111045896 retry_after=55 attempt=1
+2025-07-19 14:48:21 - Player Data Updated triggered: player_id=115218662 old_name=nutoothless new_name=nutty old_state=786 new_state=786 old_furnance_level=70 new_furnance_level=70
+2025-07-19 14:48:22 - RATE_LIMIT triggered: player_id=115451564 retry_after=54 attempt=1
+2025-07-19 14:49:17 - RATE_LIMIT triggered: player_id=115451564 retry_after=0 attempt=2
+2025-07-19 14:49:17 - RATE_LIMIT triggered: player_id=115451564 retry_after=0 attempt=3
+2025-07-19 14:49:22 - RATE_LIMIT triggered: player_id=130474399 retry_after=54 attempt=1
+2025-07-19 14:50:17 - RATE_LIMIT triggered: player_id=130474399 retry_after=0 attempt=2
+2025-07-19 14:50:17 - RATE_LIMIT triggered: player_id=130474399 retry_after=0 attempt=3
+2025-07-19 14:50:18 - Player Data Updated triggered: player_id=314015520 old_name=HiccupHubnut new_name=hubnut old_state=786 new_state=786 old_furnance_level=57 new_furnance_level=57
+2025-07-19 19:24:01 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-07-19 19:24:06 - Player Data Updated triggered: player_id=101481094 old_name=CeloviC7 new_name=celovic7 old_state=786 new_state=786 old_furnance_level=60 new_furnance_level=60
+2025-07-19 19:24:14 - RATE_LIMIT triggered: player_id=111045896 retry_after=49 attempt=1
+2025-07-19 19:25:08 - Player Data Updated triggered: player_id=114796074 old_name=raymundO new_name=sniperwipeR old_state=786 new_state=786 old_furnance_level=70 new_furnance_level=70
+2025-07-19 19:25:10 - Player Data Updated triggered: player_id=115238736 old_name=La�borkBORKd new_name=BORKborkBORKd old_state=786 new_state=786 old_furnance_level=80 new_furnance_level=80
+2025-07-19 19:25:12 - RATE_LIMIT triggered: player_id=115451564 retry_after=52 attempt=1
+2025-07-19 19:26:14 - RATE_LIMIT triggered: player_id=130474399 retry_after=52 attempt=1
+2025-07-20 09:07:45 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-07-20 09:07:47 - Player Data Updated triggered: player_id=51854004 old_name=Reksio new_name=Noone old_state=786 new_state=786 old_furnance_level=71 new_furnance_level=71
+2025-07-20 09:07:47 - Player Data Updated triggered: player_id=51988004 old_name=BLOODY�RICK new_name=BLOODLINE old_state=786 new_state=786 old_furnance_level=70 new_furnance_level=70
+2025-07-20 09:07:47 - Player Data Updated triggered: player_id=87202075 old_name=PinguOfJamz new_name=GodOfJamz old_state=786 new_state=786 old_furnance_level=67 new_furnance_level=67
+2025-07-20 09:07:52 - RATE_LIMIT triggered: player_id=111045896 retry_after=55 attempt=1
+2025-07-20 09:08:49 - Player Data Updated triggered: player_id=113813337 old_name=Scooby�Doo new_name=Flipper old_state=786 new_state=786 old_furnance_level=77 new_furnance_level=77
+2025-07-20 09:08:53 - RATE_LIMIT triggered: player_id=115451564 retry_after=55 attempt=1
+2025-07-20 09:09:52 - Player Data Updated triggered: player_id=119343790 old_name=Postman�Pat new_name=Connar old_state=786 new_state=786 old_furnance_level=75 new_furnance_level=75
+2025-07-20 09:09:53 - RATE_LIMIT triggered: player_id=130474399 retry_after=54 attempt=1
+2025-07-20 18:13:04 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-07-20 18:13:37 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 106676230:  player_id=106676230
+2025-07-20 18:13:41 - RATE_LIMIT triggered: player_id=109304195 retry_after=25 attempt=1
+2025-07-20 18:14:13 - RATE_LIMIT triggered: player_id=115415930 retry_after=54 attempt=1
+2025-07-20 18:15:10 - Player Data Updated triggered: player_id=116794789 old_name=SheRa�Feral new_name=Lady�Feral old_state=786 new_state=786 old_furnance_level=66 new_furnance_level=66
+2025-07-20 18:15:10 - Player Data Updated triggered: player_id=116904013 old_name=Angel new_name=Bifi old_state=786 new_state=786 old_furnance_level=55 new_furnance_level=55
+2025-07-20 18:15:14 - RATE_LIMIT triggered: player_id=125986570 retry_after=53 attempt=1
+2025-07-21 11:00:21 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-07-21 11:00:28 - RATE_LIMIT triggered: player_id=111045896 retry_after=55 attempt=1
+2025-07-21 11:01:24 - Player Data Updated triggered: player_id=112335287 old_name=WhiteRabbit new_name=WhiteRabbit old_state=786 new_state=786 old_furnance_level=75 new_furnance_level=76
+2025-07-21 11:01:25 - Player Data Updated triggered: player_id=113350675 old_name=~Saan~ new_name=~Saan~ old_state=786 new_state=786 old_furnance_level=57 new_furnance_level=58
+2025-07-21 11:01:26 - Player Data Updated triggered: player_id=113992206 old_name=FranzHermann new_name=FranzHermann old_state=786 new_state=786 old_furnance_level=70 new_furnance_level=71
+2025-07-21 11:01:28 - Player Data Updated triggered: player_id=115238736 old_name=BORKborkBORKd new_name=goodbye_forever old_state=786 new_state=786 old_furnance_level=80 new_furnance_level=80
+2025-07-21 11:01:29 - RATE_LIMIT triggered: player_id=115451564 retry_after=54 attempt=1
+2025-07-21 11:02:24 - Player Data Updated triggered: player_id=116008520 old_name=Butzie new_name=Butzie old_state=786 new_state=786 old_furnance_level=63 new_furnance_level=64
+2025-07-21 11:02:28 - Player Data Updated triggered: player_id=119409197 old_name=Dheya new_name=Dheya old_state=786 new_state=786 old_furnance_level=71 new_furnance_level=72
+2025-07-21 11:02:29 - RATE_LIMIT triggered: player_id=130474399 retry_after=54 attempt=1
+2025-07-21 11:03:23 - RATE_LIMIT triggered: player_id=130474399 retry_after=0 attempt=2
+2025-07-21 11:03:23 - RATE_LIMIT triggered: player_id=130474399 retry_after=0 attempt=3
+2025-07-21 14:10:17 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-07-21 14:10:37 - Player Data Updated triggered: player_id=109304195 old_name=Mario new_name=Mario old_state=786 new_state=786 old_furnance_level=66 new_furnance_level=67
+2025-07-21 14:10:37 - RATE_LIMIT triggered: player_id=111045896 retry_after=42 attempt=1
+2025-07-21 14:11:34 - RATE_LIMIT triggered: player_id=115451564 retry_after=48 attempt=1
+2025-07-21 14:12:38 - RATE_LIMIT triggered: player_id=130474399 retry_after=45 attempt=1
+2025-07-21 19:00:08 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-07-21 19:00:15 - RATE_LIMIT triggered: player_id=111045896 retry_after=54 attempt=1
+2025-07-21 19:01:15 - RATE_LIMIT triggered: player_id=115451564 retry_after=55 attempt=1
+2025-07-21 19:02:16 - RATE_LIMIT triggered: player_id=130474399 retry_after=55 attempt=1
+2025-07-21 19:03:13 - Player Data Updated triggered: player_id=415238120 old_name=Paleta new_name=MiniAtabald old_state=786 new_state=786 old_furnance_level=24 new_furnance_level=24
+2025-07-21 19:03:13 - Player Data Updated triggered: player_id=450136265 old_name=chorizo new_name=Wife�Stealer old_state=786 new_state=786 old_furnance_level=15 new_furnance_level=15
+2025-07-21 20:11:48 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-07-21 20:11:55 - RATE_LIMIT triggered: player_id=111045896 retry_after=55 attempt=1
+2025-07-21 20:12:56 - RATE_LIMIT triggered: player_id=115451564 retry_after=55 attempt=1
+2025-07-21 20:13:56 - RATE_LIMIT triggered: player_id=130474399 retry_after=56 attempt=1
+2025-07-22 09:07:55 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-07-22 09:07:57 - Player Data Updated triggered: player_id=101088874 old_name=Harry�Potter new_name=Harry�Potter old_state=786 new_state=786 old_furnance_level=74 new_furnance_level=75
+2025-07-22 09:08:01 - RATE_LIMIT triggered: player_id=111045896 retry_after=54 attempt=1
+2025-07-22 09:08:56 - RATE_LIMIT triggered: player_id=111045896 retry_after=0 attempt=2
+2025-07-22 09:08:56 - RATE_LIMIT triggered: player_id=111045896 retry_after=0 attempt=3
+2025-07-22 09:08:56 - RATE_LIMIT triggered: player_id=111045896 retry_after=0 attempt=4
+2025-07-22 09:08:58 - Player Data Updated triggered: player_id=113992206 old_name=FranzHermann new_name=FranzHermann old_state=786 new_state=786 old_furnance_level=71 new_furnance_level=72
+2025-07-22 09:09:02 - RATE_LIMIT triggered: player_id=115451564 retry_after=54 attempt=1
+2025-07-22 09:10:01 - Player Data Updated triggered: player_id=117135108 old_name=Musa_Reina new_name=Reina old_state=786 new_state=786 old_furnance_level=70 new_furnance_level=70
+2025-07-22 09:10:07 - RATE_LIMIT triggered: player_id=130474399 retry_after=50 attempt=1
+2025-07-22 11:18:50 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-07-22 11:18:56 - RATE_LIMIT triggered: player_id=111045896 retry_after=55 attempt=1
+2025-07-22 11:19:57 - RATE_LIMIT triggered: player_id=115451564 retry_after=55 attempt=1
+2025-07-22 11:20:58 - RATE_LIMIT triggered: player_id=130474399 retry_after=54 attempt=1
+2025-07-22 11:21:52 - RATE_LIMIT triggered: player_id=130474399 retry_after=0 attempt=2
+2025-07-22 11:21:52 - RATE_LIMIT triggered: player_id=130474399 retry_after=0 attempt=3
+2025-07-23 09:03:00 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-07-23 09:03:02 - Player outside state 786 triggered: player_id=101481094 player_name=celovic7 state=735
+2025-07-23 09:03:04 - Player Data Updated triggered: player_id=102878546 old_name=G3N0 new_name=G3N0 old_state=786 new_state=786 old_furnance_level=65 new_furnance_level=66
+2025-07-23 09:03:05 - Player outside state 786 triggered: player_id=103350190 player_name=�GHOST!! state=891
+2025-07-23 09:03:06 - Player outside state 786 triggered: player_id=106346377 player_name=Esche state=735
+2025-07-23 09:03:07 - RATE_LIMIT triggered: player_id=111045896 retry_after=55 attempt=1
+2025-07-23 09:04:07 - Player Data Updated triggered: player_id=115402136 old_name=ZaMu�D new_name=#692�ZaMu�D old_state=786 new_state=786 old_furnance_level=60 new_furnance_level=60
+2025-07-23 09:04:07 - RATE_LIMIT triggered: player_id=115451564 retry_after=55 attempt=1
+2025-07-23 09:05:05 - Player outside state 786 triggered: player_id=116904013 player_name=Bifi state=735
+2025-07-23 09:05:07 - Player Data Updated triggered: player_id=119319358 old_name=Poison�Ivy new_name=P�O�I�S�O�N old_state=786 new_state=786 old_furnance_level=70 new_furnance_level=70
+2025-07-23 09:05:08 - RATE_LIMIT triggered: player_id=130474399 retry_after=55 attempt=1
+2025-07-23 09:06:05 - Player Data Updated triggered: player_id=219503595 old_name=Bad�Landi new_name=Mini�Landi old_state=786 new_state=786 old_furnance_level=30 new_furnance_level=30
+2025-07-23 09:06:06 - Player Data Updated triggered: player_id=415238120 old_name=MiniAtabald new_name=ZaMu�D_O old_state=786 new_state=786 old_furnance_level=24 new_furnance_level=24
+2025-07-23 09:06:06 - Player Data Updated triggered: player_id=450136265 old_name=Wife�Stealer new_name=ZaMu old_state=786 new_state=786 old_furnance_level=15 new_furnance_level=16
+2025-07-23 09:29:07 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-07-23 09:29:09 - Player outside state 786 triggered: player_id=101481094 player_name=celovic7 state=735
+2025-07-23 09:29:11 - Player outside state 786 triggered: player_id=103350190 player_name=�GHOST!! state=891
+2025-07-23 09:29:12 - Player outside state 786 triggered: player_id=106346377 player_name=Esche state=735
+2025-07-23 09:29:13 - RATE_LIMIT triggered: player_id=111045896 retry_after=55 attempt=1
+2025-07-23 09:30:14 - RATE_LIMIT triggered: player_id=115451564 retry_after=54 attempt=1
+2025-07-23 09:31:08 - RATE_LIMIT triggered: player_id=115451564 retry_after=0 attempt=2
+2025-07-23 09:31:08 - RATE_LIMIT triggered: player_id=115451564 retry_after=0 attempt=3
+2025-07-23 09:31:08 - RATE_LIMIT triggered: player_id=115451564 retry_after=0 attempt=4
+2025-07-23 09:31:11 - Player outside state 786 triggered: player_id=116904013 player_name=Bifi state=735
+2025-07-23 09:31:14 - RATE_LIMIT triggered: player_id=130474399 retry_after=55 attempt=1
+2025-07-23 09:32:05 - RATE_LIMIT triggered: player_id=101481094 retry_after=4 attempt=1
+2025-07-23 09:32:33 - DETAILS_INTERACTION - DELETE triggered: player=celovic7 player_id=101481094
+2025-07-23 09:33:10 - DETAILS_INTERACTION - DELETE triggered: player=�GHOST!! player_id=103350190
+2025-07-23 09:33:31 - DETAILS_INTERACTION - DELETE triggered: player=Esche player_id=106346377
+2025-07-23 09:33:53 - DETAILS_INTERACTION - DELETE triggered: player=Bifi player_id=116904013
+2025-07-23 09:45:13 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-07-23 09:45:19 - RATE_LIMIT triggered: player_id=112564265 retry_after=55 attempt=1
+2025-07-23 09:46:20 - RATE_LIMIT triggered: player_id=116068494 retry_after=55 attempt=1
+2025-07-23 14:43:21 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-07-23 14:43:28 - RATE_LIMIT triggered: player_id=112564265 retry_after=55 attempt=1
+2025-07-23 14:44:29 - RATE_LIMIT triggered: player_id=116068494 retry_after=55 attempt=1
+2025-07-23 14:45:30 - RATE_LIMIT triggered: player_id=149811443 retry_after=55 attempt=1
+2025-07-24 21:43:04 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-07-24 21:43:04 - Thread deleted triggered: created_on=2025-07-17 20:42:51.956000+00:00
+2025-07-24 21:43:05 - Thread deleted triggered: created_on=2025-07-17 20:43:40.829000+00:00
+2025-07-24 21:43:05 - Thread deleted triggered: created_on=2025-07-17 20:44:45.824000+00:00
+2025-07-24 21:43:05 - Thread deleted triggered: created_on=2025-07-17 20:49:14.365000+00:00
+2025-07-24 21:43:06 - Player Data Updated triggered: player_id=87202075 old_name=GodOfJamz new_name=GodOfJamz old_state=786 new_state=786 old_furnance_level=67 new_furnance_level=68
+2025-07-24 21:43:06 - Thread deleted triggered: created_on=2025-07-17 20:54:13.297000+00:00
+2025-07-24 21:43:06 - Thread deleted triggered: created_on=2025-07-17 20:55:06.855000+00:00
+2025-07-24 21:43:06 - Thread deleted triggered: created_on=2025-07-17 21:02:03.933000+00:00
+2025-07-24 21:43:06 - Thread deleted triggered: created_on=2025-07-17 21:06:18.699000+00:00
+2025-07-24 21:43:07 - Thread deleted triggered: created_on=2025-07-17 21:07:37.368000+00:00
+2025-07-24 21:43:07 - Thread deleted triggered: created_on=2025-07-17 23:51:31.307000+00:00
+2025-07-24 21:43:10 - RATE_LIMIT triggered: player_id=112564265 retry_after=55 attempt=1
+2025-07-24 21:43:33 - RATE_LIMIT triggered: player_id=50349067 retry_after=32 attempt=1
+2025-07-24 21:44:09 - Player Data Updated triggered: player_id=113992206 old_name=FranzHermann new_name=FranzHermann old_state=786 new_state=786 old_furnance_level=72 new_furnance_level=73
+2025-07-24 21:44:12 - Player Data Updated triggered: player_id=115238736 old_name=goodbye_forever new_name=BORKborkBORKd old_state=786 new_state=786 old_furnance_level=80 new_furnance_level=80
+2025-07-24 21:44:12 - RATE_LIMIT triggered: player_id=115415930 retry_after=53 attempt=1
+2025-07-24 21:44:13 - RATE_LIMIT triggered: player_id=51807757 retry_after=52 attempt=1
+2025-07-24 21:45:12 - RATE_LIMIT triggered: player_id=51988004 retry_after=53 attempt=1
+2025-07-24 21:45:12 - RATE_LIMIT triggered: player_id=119376384 retry_after=53 attempt=1
+2025-07-24 21:46:09 - Player Data Updated triggered: player_id=450136265 old_name=ZaMu new_name=ZaMu old_state=786 new_state=786 old_furnance_level=16 new_furnance_level=17
+2025-07-24 21:46:26 - RATE_LIMIT triggered: player_id=102262977 retry_after=41 attempt=1
+2025-07-24 21:47:58 - RATE_LIMIT triggered: player_id=105168911 retry_after=9 attempt=1
+2025-07-24 21:48:57 - RATE_LIMIT triggered: player_id=113813337 retry_after=11 attempt=1
+2025-07-24 21:49:59 - RATE_LIMIT triggered: player_id=114857746 retry_after=10 attempt=1
+2025-07-24 21:52:01 - RATE_LIMIT triggered: player_id=117187275 retry_after=9 attempt=1
+2025-07-24 21:53:02 - RATE_LIMIT triggered: player_id=122525724 retry_after=9 attempt=1
+2025-07-24 21:54:01 - RATE_LIMIT triggered: player_id=450431955 retry_after=10 attempt=1
+2025-07-25 09:40:57 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-07-25 09:41:04 - RATE_LIMIT triggered: player_id=111045896 retry_after=55 attempt=1
+2025-07-25 09:42:05 - RATE_LIMIT triggered: player_id=115415930 retry_after=55 attempt=1
+2025-07-25 09:43:06 - RATE_LIMIT triggered: player_id=125986570 retry_after=54 attempt=1
+2025-07-25 09:44:00 - RATE_LIMIT triggered: player_id=125986570 retry_after=-1753458240 attempt=2
+2025-07-25 09:44:01 - Player Data Updated triggered: player_id=149284639 old_name=Bebe new_name=Bebe old_state=786 new_state=786 old_furnance_level=52 new_furnance_level=53
+2025-07-25 10:57:57 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-07-25 10:58:04 - RATE_LIMIT triggered: player_id=111045896 retry_after=55 attempt=1
+2025-07-25 10:59:04 - RATE_LIMIT triggered: player_id=115451564 retry_after=54 attempt=1
+2025-07-25 10:59:59 - RATE_LIMIT triggered: player_id=115451564 retry_after=0 attempt=2
+2025-07-25 10:59:59 - RATE_LIMIT triggered: player_id=115451564 retry_after=0 attempt=3
+2025-07-25 11:00:05 - RATE_LIMIT triggered: player_id=130474399 retry_after=54 attempt=1
+2025-07-26 08:10:39 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-07-26 08:10:40 - Thread deleted triggered: created_on=2025-07-18 22:32:41.953000+00:00
+2025-07-26 08:10:41 - Thread deleted triggered: created_on=2025-07-18 22:37:42.237000+00:00
+2025-07-26 08:10:41 - Thread deleted triggered: created_on=2025-07-18 22:40:14.091000+00:00
+2025-07-26 08:10:41 - Thread deleted triggered: created_on=2025-07-18 22:54:37.669000+00:00
+2025-07-26 08:10:41 - Player Data Updated triggered: player_id=51854004 old_name=Noone new_name=Noone old_state=786 new_state=786 old_furnance_level=71 new_furnance_level=72
+2025-07-26 08:10:41 - Thread deleted triggered: created_on=2025-07-18 23:00:55.245000+00:00
+2025-07-26 08:10:42 - Thread deleted triggered: created_on=2025-07-19 00:01:14.649000+00:00
+2025-07-26 08:10:42 - Thread deleted triggered: created_on=2025-07-19 01:32:35.193000+00:00
+2025-07-26 08:10:42 - Thread deleted triggered: created_on=2025-07-19 01:37:20.775000+00:00
+2025-07-26 08:10:43 - Thread deleted triggered: created_on=2025-07-19 01:39:01.815000+00:00
+2025-07-26 08:10:43 - Thread deleted triggered: created_on=2025-07-19 02:19:16.063000+00:00
+2025-07-26 08:10:46 - Player Data Updated triggered: player_id=109304195 old_name=Mario new_name=Mario old_state=786 new_state=786 old_furnance_level=67 new_furnance_level=68
+2025-07-26 08:10:46 - RATE_LIMIT triggered: player_id=111045896 retry_after=55 attempt=1
+2025-07-26 08:10:59 - RATE_LIMIT triggered: player_id=50349067 retry_after=42 attempt=1
+2025-07-26 08:11:49 - RATE_LIMIT triggered: player_id=115284785 retry_after=53 attempt=1
+2025-07-26 08:11:52 - RATE_LIMIT triggered: player_id=51807757 retry_after=49 attempt=1
+2025-07-26 08:12:44 - Player Data Updated triggered: player_id=116008520 old_name=Butzie new_name=Butzie old_state=786 new_state=786 old_furnance_level=64 new_furnance_level=65
+2025-07-26 08:12:48 - Player Data Updated triggered: player_id=117297141 old_name=NABITaZABIT new_name=NABITaZABIT old_state=786 new_state=786 old_furnance_level=70 new_furnance_level=71
+2025-07-26 08:12:48 - RATE_LIMIT triggered: player_id=117770849 retry_after=53 attempt=1
+2025-07-26 08:12:51 - RATE_LIMIT triggered: player_id=51988004 retry_after=51 attempt=1
+2025-07-26 08:13:42 - RATE_LIMIT triggered: player_id=117770849 retry_after=0 attempt=2
+2025-07-26 08:13:46 - Player Data Updated triggered: player_id=314015520 old_name=hubnut new_name=hubnut old_state=786 new_state=786 old_furnance_level=57 new_furnance_level=58
+2025-07-26 08:13:56 - RATE_LIMIT triggered: player_id=100744932 retry_after=45 attempt=1
+2025-07-26 08:14:42 - RATE_LIMIT triggered: player_id=100744932 retry_after=0 attempt=2
+2025-07-26 08:14:42 - RATE_LIMIT triggered: player_id=100744932 retry_after=0 attempt=3
+2025-07-26 08:15:32 - RATE_LIMIT triggered: player_id=103071627 retry_after=9 attempt=1
+2025-07-26 08:15:42 - RATE_LIMIT triggered: player_id=103071627 retry_after=0 attempt=2
+2025-07-26 08:16:32 - RATE_LIMIT triggered: player_id=112502064 retry_after=10 attempt=1
+2025-07-26 08:17:29 - RATE_LIMIT triggered: player_id=114593891 retry_after=14 attempt=1
+2025-07-26 08:18:32 - RATE_LIMIT triggered: player_id=116008520 retry_after=12 attempt=1
+2025-07-26 08:19:34 - RATE_LIMIT triggered: player_id=117281114 retry_after=11 attempt=1
+2025-07-26 08:20:41 - RATE_LIMIT triggered: player_id=123466994 retry_after=5 attempt=1
+2025-07-26 08:21:34 - RATE_LIMIT triggered: player_id=450431955 retry_after=12 attempt=1
+2025-07-26 12:28:45 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-07-26 12:28:54 - RATE_LIMIT triggered: player_id=111045896 retry_after=55 attempt=1
+2025-07-26 12:29:54 - Player Data Updated triggered: player_id=115156647 old_name=Black_Dragon new_name=Black_Dragon old_state=786 new_state=786 old_furnance_level=60 new_furnance_level=61
+2025-07-26 12:29:55 - RATE_LIMIT triggered: player_id=115451564 retry_after=55 attempt=1
+2025-07-26 12:30:56 - RATE_LIMIT triggered: player_id=130474399 retry_after=55 attempt=1
+2025-07-27 11:29:23 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-07-27 11:29:26 - Player Data Updated triggered: player_id=102262977 old_name=Ladybug new_name=Ladybug old_state=786 new_state=786 old_furnance_level=71 new_furnance_level=72
+2025-07-27 11:29:30 - Player Data Updated triggered: player_id=109304195 old_name=Mario new_name=Beerwolf old_state=786 new_state=786 old_furnance_level=68 new_furnance_level=68
+2025-07-27 11:29:30 - RATE_LIMIT triggered: player_id=111045896 retry_after=55 attempt=1
+2025-07-27 11:30:28 - Player Data Updated triggered: player_id=114071735 old_name=TheeHunter new_name=TheeHunter old_state=786 new_state=786 old_furnance_level=58 new_furnance_level=59
+2025-07-27 11:30:31 - RATE_LIMIT triggered: player_id=115451564 retry_after=55 attempt=1
+2025-07-27 11:31:31 - Player Data Updated triggered: player_id=119409197 old_name=Dheya new_name=Dheya old_state=786 new_state=786 old_furnance_level=72 new_furnance_level=73
+2025-07-27 11:31:32 - RATE_LIMIT triggered: player_id=130474399 retry_after=55 attempt=1
+2025-07-27 11:32:29 - Player Data Updated triggered: player_id=450136265 old_name=ZaMu new_name=ZaMu old_state=786 new_state=786 old_furnance_level=17 new_furnance_level=18
+2025-07-28 07:10:27 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-07-28 07:10:29 - Player Data Updated triggered: player_id=51854004 old_name=Noone new_name=Noone old_state=786 new_state=786 old_furnance_level=72 new_furnance_level=73
+2025-07-28 07:10:33 - Player Data Updated triggered: player_id=106676230 old_name=Lord�w7w7 new_name=Lord�w7w7 old_state=786 new_state=786 old_furnance_level=55 new_furnance_level=56
+2025-07-28 07:10:34 - RATE_LIMIT triggered: player_id=111045896 retry_after=54 attempt=1
+2025-07-28 07:11:28 - RATE_LIMIT triggered: player_id=111045896 retry_after=0 attempt=2
+2025-07-28 07:11:29 - Player Data Updated triggered: player_id=113350675 old_name=~Saan~ new_name=~Saan~ old_state=786 new_state=786 old_furnance_level=58 new_furnance_level=59
+2025-07-28 07:11:33 - Player Data Updated triggered: player_id=115356841 old_name=Revenga new_name=Revenga old_state=786 new_state=786 old_furnance_level=68 new_furnance_level=69
+2025-07-28 07:11:33 - RATE_LIMIT triggered: player_id=115451564 retry_after=55 attempt=1
+2025-07-28 07:12:34 - RATE_LIMIT triggered: player_id=130474399 retry_after=55 attempt=1
+2025-07-29 07:00:07 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-07-29 07:00:08 - Thread deleted triggered: created_on=2025-07-22 02:11:58.850000+00:00
+2025-07-29 07:00:10 - Player Data Updated triggered: player_id=102262977 old_name=Ladybug new_name=Ladybug old_state=786 new_state=786 old_furnance_level=72 new_furnance_level=73
+2025-07-29 07:00:14 - RATE_LIMIT triggered: player_id=111045896 retry_after=55 attempt=1
+2025-07-29 07:01:15 - RATE_LIMIT triggered: player_id=115451564 retry_after=54 attempt=1
+2025-07-29 07:02:10 - Player Data Updated triggered: player_id=115451564 old_name=11_TONI new_name=11_TONI old_state=786 new_state=786 old_furnance_level=65 new_furnance_level=66
+2025-07-29 07:02:15 - RATE_LIMIT triggered: player_id=130474399 retry_after=54 attempt=1
+2025-07-29 07:03:09 - RATE_LIMIT triggered: player_id=130474399 retry_after=0 attempt=2
+2025-07-29 07:03:09 - RATE_LIMIT triggered: player_id=130474399 retry_after=0 attempt=3
+2025-07-29 07:03:10 - RATE_LIMIT triggered: player_id=130474399 retry_after=0 attempt=4
+2025-07-30 09:14:43 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-07-30 09:14:49 - RATE_LIMIT triggered: player_id=111045896 retry_after=55 attempt=1
+2025-07-30 09:15:46 - Player Data Updated triggered: player_id=113813337 old_name=Flipper new_name=Bungholio old_state=786 new_state=786 old_furnance_level=77 new_furnance_level=77
+2025-07-30 09:15:47 - Player Data Updated triggered: player_id=114071735 old_name=TheeHunter new_name=TheeHunter old_state=786 new_state=786 old_furnance_level=59 new_furnance_level=60
+2025-07-30 09:15:51 - RATE_LIMIT triggered: player_id=50349067 retry_after=54 attempt=1
+2025-07-30 09:15:51 - RATE_LIMIT triggered: player_id=115415930 retry_after=54 attempt=1
+2025-07-30 09:16:49 - Player Data Updated triggered: player_id=117266386 old_name=CruellaDeVille new_name=GoddessofChaos old_state=786 new_state=786 old_furnance_level=65 new_furnance_level=65
+2025-07-30 09:16:51 - RATE_LIMIT triggered: player_id=119409197 retry_after=55 attempt=1
+2025-07-30 09:16:54 - RATE_LIMIT triggered: player_id=51854004 retry_after=52 attempt=1
+2025-07-30 09:18:05 - RATE_LIMIT triggered: player_id=101826069 retry_after=42 attempt=1
+2025-07-30 09:19:39 - RATE_LIMIT triggered: player_id=104513373 retry_after=9 attempt=1
+2025-07-30 09:20:38 - RATE_LIMIT triggered: player_id=112564265 retry_after=11 attempt=1
+2025-07-30 09:21:44 - RATE_LIMIT triggered: player_id=114537746 retry_after=5 attempt=1
+2025-07-30 09:21:49 - RATE_LIMIT triggered: player_id=114537746 retry_after=0 attempt=2
+2025-07-30 09:21:49 - RATE_LIMIT triggered: player_id=114537746 retry_after=0 attempt=3
+2025-07-30 09:21:49 - RATE_LIMIT triggered: player_id=114537746 retry_after=0 attempt=4
+2025-07-30 09:22:42 - RATE_LIMIT triggered: player_id=115415930 retry_after=8 attempt=1
+2025-07-30 09:23:49 - RATE_LIMIT triggered: player_id=116828054 retry_after=2 attempt=1
+2025-07-30 09:24:46 - RATE_LIMIT triggered: player_id=119319358 retry_after=5 attempt=1
+2025-07-30 09:24:51 - RATE_LIMIT triggered: player_id=119319358 retry_after=0 attempt=2
+2025-07-30 09:24:51 - RATE_LIMIT triggered: player_id=119319358 retry_after=0 attempt=3
+2025-07-30 09:25:45 - RATE_LIMIT triggered: player_id=219503595 retry_after=6 attempt=1
+2025-07-31 11:30:17 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-07-31 11:30:19 - Player Data Updated triggered: player_id=51854004 old_name=Noone new_name=Noone old_state=786 new_state=786 old_furnance_level=73 new_furnance_level=74
+2025-07-31 11:30:23 - RATE_LIMIT triggered: player_id=111045896 retry_after=55 attempt=1
+2025-07-31 11:31:23 - Player Data Updated triggered: player_id=115402136 old_name=#692�ZaMu�D new_name=SaM�D old_state=786 new_state=786 old_furnance_level=60 new_furnance_level=60
+2025-07-31 11:31:24 - RATE_LIMIT triggered: player_id=115451564 retry_after=55 attempt=1
+2025-07-31 11:32:24 - RATE_LIMIT triggered: player_id=130474399 retry_after=55 attempt=1
+2025-08-01 09:14:10 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-08-01 09:14:11 - Thread deleted triggered: created_on=2025-07-25 03:43:32.105000+00:00
+2025-08-01 09:14:14 - Player Data Updated triggered: player_id=102262977 old_name=Ladybug new_name=Ladybug old_state=786 new_state=786 old_furnance_level=73 new_furnance_level=74
+2025-08-01 09:14:15 - Player Data Updated triggered: player_id=102878546 old_name=G3N0 new_name=G3N0 old_state=786 new_state=786 old_furnance_level=66 new_furnance_level=67
+2025-08-01 09:14:18 - RATE_LIMIT triggered: player_id=111045896 retry_after=53 attempt=1
+2025-08-01 09:15:22 - RATE_LIMIT triggered: player_id=115451564 retry_after=50 attempt=1
+2025-08-01 09:16:21 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117297141:  player_id=117297141
+2025-08-01 09:16:25 - Player Data Updated triggered: player_id=123466994 old_name=Sky�Reacher new_name=Sky�Reacher old_state=786 new_state=786 old_furnance_level=65 new_furnance_level=66
+2025-08-01 09:16:26 - RATE_LIMIT triggered: player_id=125986570 retry_after=48 attempt=1
+2025-08-01 09:17:15 - Player Data Updated triggered: player_id=149284639 old_name=Bebe new_name=Bebe old_state=786 new_state=786 old_furnance_level=53 new_furnance_level=54
+2025-08-01 10:11:28 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-08-01 10:11:34 - Player Data Updated triggered: player_id=104939026 old_name=�Mando� new_name=�Mando� old_state=786 new_state=786 old_furnance_level=66 new_furnance_level=67
+2025-08-01 10:11:35 - RATE_LIMIT triggered: player_id=111045896 retry_after=54 attempt=1
+2025-08-01 10:12:07 - RATE_LIMIT triggered: player_id=50349067 retry_after=22 attempt=1
+2025-08-01 10:12:30 - RATE_LIMIT triggered: player_id=111045896 retry_after=0 attempt=2
+2025-08-01 10:12:36 - RATE_LIMIT triggered: player_id=115284785 retry_after=53 attempt=1
+2025-08-01 10:12:37 - RATE_LIMIT triggered: player_id=51854004 retry_after=53 attempt=1
+2025-08-01 10:13:36 - RATE_LIMIT triggered: player_id=119319358 retry_after=54 attempt=1
+2025-08-01 10:13:36 - RATE_LIMIT triggered: player_id=87202075 retry_after=54 attempt=1
+2025-08-01 10:14:51 - RATE_LIMIT triggered: player_id=101826069 retry_after=40 attempt=1
+2025-08-01 10:16:21 - RATE_LIMIT triggered: player_id=103481315 retry_after=10 attempt=1
+2025-08-01 10:17:29 - RATE_LIMIT triggered: player_id=112502064 retry_after=3 attempt=1
+2025-08-01 10:18:24 - RATE_LIMIT triggered: player_id=114208275 retry_after=8 attempt=1
+2025-08-01 10:19:22 - RATE_LIMIT triggered: player_id=115284785 retry_after=11 attempt=1
+2025-08-01 10:20:29 - RATE_LIMIT triggered: player_id=116549480 retry_after=5 attempt=1
+2025-08-01 10:21:29 - RATE_LIMIT triggered: player_id=117688011 retry_after=6 attempt=1
+2025-08-01 10:22:29 - RATE_LIMIT triggered: player_id=131991290 retry_after=6 attempt=1
+2025-08-01 10:23:33 - RATE_LIMIT triggered: player_id=450431955 retry_after=3 attempt=1
+2025-08-01 10:23:36 - RATE_LIMIT triggered: player_id=450431955 retry_after=0 attempt=2
+2025-08-04 23:45:18 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-08-04 23:45:23 - Player Data Updated triggered: player_id=102262977 old_name=Ladybug new_name=Ladybug old_state=786 new_state=786 old_furnance_level=74 new_furnance_level=75
+2025-08-04 23:45:24 - Player Data Updated triggered: player_id=102776734 old_name=Landi new_name=Landi old_state=786 new_state=786 old_furnance_level=71 new_furnance_level=72
+2025-08-04 23:45:24 - Player Data Updated triggered: player_id=102878546 old_name=G3N0 new_name=G3N0 old_state=786 new_state=786 old_furnance_level=67 new_furnance_level=68
+2025-08-04 23:45:24 - Player Data Updated triggered: player_id=102923783 old_name=Liv new_name=Liv old_state=786 new_state=786 old_furnance_level=78 new_furnance_level=79
+2025-08-04 23:45:26 - Player Data Updated triggered: player_id=109304195 old_name=Beerwolf new_name=Beerwolf old_state=786 new_state=786 old_furnance_level=68 new_furnance_level=69
+2025-08-04 23:45:27 - RATE_LIMIT triggered: player_id=111045896 retry_after=51 attempt=1
+2025-08-04 23:46:22 - Player Data Updated triggered: player_id=113452450 old_name=HomeMouse new_name=HomeMouse old_state=786 new_state=786 old_furnance_level=60 new_furnance_level=61
+2025-08-04 23:46:22 - Player Data Updated triggered: player_id=113813337 old_name=Bungholio new_name=Knightmare old_state=786 new_state=786 old_furnance_level=77 new_furnance_level=77
+2025-08-04 23:46:28 - RATE_LIMIT triggered: player_id=115451564 retry_after=51 attempt=1
+2025-08-04 23:47:20 - Player Data Updated triggered: player_id=115451564 old_name=11_TONI new_name=11_TONI old_state=786 new_state=786 old_furnance_level=66 new_furnance_level=67
+2025-08-04 23:47:21 - Player Data Updated triggered: player_id=115586561 old_name=Jess⠀ new_name=Jess⠀ old_state=786 new_state=786 old_furnance_level=65 new_furnance_level=67
+2025-08-04 23:47:24 - Player Data Updated triggered: player_id=117187275 old_name=Aigorin new_name=Aigorin old_state=786 new_state=786 old_furnance_level=70 new_furnance_level=71
+2025-08-04 23:47:24 - Player Data Updated triggered: player_id=117281114 old_name=Reissmann new_name=Reissmann old_state=786 new_state=786 old_furnance_level=60 new_furnance_level=61
+2025-08-04 23:47:26 - Player Data Updated triggered: player_id=117421795 old_name=Lady۝Coke new_name=Lady۝Coke old_state=786 new_state=786 old_furnance_level=70 new_furnance_level=71
+2025-08-04 23:47:28 - Player Data Updated triggered: player_id=123466994 old_name=Sky Reacher new_name=Sky Reacher old_state=786 new_state=786 old_furnance_level=66 new_furnance_level=67
+2025-08-04 23:47:29 - RATE_LIMIT triggered: player_id=130474399 retry_after=51 attempt=1
+2025-08-04 23:48:22 - Player Data Updated triggered: player_id=159506970 old_name=Mini_ʳᵃᶠᵗᵉˡ new_name=Mini_ʳᵃᶠᵗᵉˡ old_state=786 new_state=786 old_furnance_level=45 new_furnance_level=46
+2025-08-04 23:48:22 - Player Data Updated triggered: player_id=450136265 old_name=ZaMu new_name=HairyTaline old_state=786 new_state=786 old_furnance_level=18 new_furnance_level=19
+2025-08-04 23:52:08 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-08-04 23:52:19 - RATE_LIMIT triggered: player_id=111045896 retry_after=51 attempt=1
+2025-08-04 23:53:08 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-08-04 23:53:13 - RATE_LIMIT triggered: player_id=114208275 retry_after=56 attempt=1
+2025-08-04 23:53:13 - RATE_LIMIT triggered: player_id=102878546 retry_after=56 attempt=1
+2025-08-04 23:54:13 - RATE_LIMIT triggered: player_id=112502064 retry_after=56 attempt=1
+2025-08-04 23:54:14 - RATE_LIMIT triggered: player_id=115402136 retry_after=56 attempt=1
+2025-08-04 23:55:13 - RATE_LIMIT triggered: player_id=117135108 retry_after=57 attempt=1
+2025-08-04 23:55:13 - RATE_LIMIT triggered: player_id=114796074 retry_after=57 attempt=1
+2025-08-04 23:56:11 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117135108:  player_id=117135108
+2025-08-04 23:56:11 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 114796074:  player_id=114796074
+2025-08-04 23:56:11 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 114796074:  player_id=114796074
+2025-08-04 23:56:11 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117135108:  player_id=117135108
+2025-08-04 23:56:11 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117135108:  player_id=117135108
+2025-08-04 23:56:11 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 114796074:  player_id=114796074
+2025-08-04 23:56:12 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 114796074:  player_id=114796074
+2025-08-04 23:56:12 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 114796074. Last error:  player_id=114796074
+2025-08-04 23:56:12 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117135108:  player_id=117135108
+2025-08-04 23:56:12 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 117135108. Last error:  player_id=117135108
+2025-08-04 23:56:12 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 114857746:  player_id=114857746
+2025-08-04 23:56:12 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117187275:  player_id=117187275
+2025-08-04 23:56:12 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 114857746:  player_id=114857746
+2025-08-04 23:56:12 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117187275:  player_id=117187275
+2025-08-04 23:56:13 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 114857746:  player_id=114857746
+2025-08-04 23:56:13 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117187275:  player_id=117187275
+2025-08-04 23:56:13 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 114857746:  player_id=114857746
+2025-08-04 23:56:13 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117187275:  player_id=117187275
+2025-08-04 23:56:13 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 114857746:  player_id=114857746
+2025-08-04 23:56:13 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 114857746. Last error:  player_id=114857746
+2025-08-04 23:56:13 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117187275:  player_id=117187275
+2025-08-04 23:56:13 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 117187275. Last error:  player_id=117187275
+2025-08-04 23:56:14 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 114894787:  player_id=114894787
+2025-08-04 23:56:14 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117266386:  player_id=117266386
+2025-08-04 23:56:14 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 114894787:  player_id=114894787
+2025-08-04 23:56:14 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117266386:  player_id=117266386
+2025-08-04 23:56:14 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 114894787:  player_id=114894787
+2025-08-04 23:56:14 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117266386:  player_id=117266386
+2025-08-04 23:56:14 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 114894787:  player_id=114894787
+2025-08-04 23:56:14 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117266386:  player_id=117266386
+2025-08-04 23:56:15 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 114894787:  player_id=114894787
+2025-08-04 23:56:15 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 114894787. Last error:  player_id=114894787
+2025-08-04 23:56:15 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117266386:  player_id=117266386
+2025-08-04 23:56:15 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 117266386. Last error:  player_id=117266386
+2025-08-04 23:56:15 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115045585:  player_id=115045585
+2025-08-04 23:56:15 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117281114:  player_id=117281114
+2025-08-04 23:56:15 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115045585:  player_id=115045585
+2025-08-04 23:56:15 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117281114:  player_id=117281114
+2025-08-04 23:56:16 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115045585:  player_id=115045585
+2025-08-04 23:56:16 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117281114:  player_id=117281114
+2025-08-04 23:56:16 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115045585:  player_id=115045585
+2025-08-04 23:56:16 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117281114:  player_id=117281114
+2025-08-04 23:56:16 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115045585:  player_id=115045585
+2025-08-04 23:56:16 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 115045585. Last error:  player_id=115045585
+2025-08-04 23:56:16 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117281114:  player_id=117281114
+2025-08-04 23:56:16 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 117281114. Last error:  player_id=117281114
+2025-08-04 23:56:17 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117297141:  player_id=117297141
+2025-08-04 23:56:17 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115090352:  player_id=115090352
+2025-08-04 23:56:17 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117297141:  player_id=117297141
+2025-08-04 23:56:17 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115090352:  player_id=115090352
+2025-08-04 23:56:17 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117297141:  player_id=117297141
+2025-08-04 23:56:17 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115090352:  player_id=115090352
+2025-08-04 23:56:17 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117297141:  player_id=117297141
+2025-08-04 23:56:17 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115090352:  player_id=115090352
+2025-08-04 23:56:18 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117297141:  player_id=117297141
+2025-08-04 23:56:18 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 117297141. Last error:  player_id=117297141
+2025-08-04 23:56:18 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115090352:  player_id=115090352
+2025-08-04 23:56:18 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 115090352. Last error:  player_id=115090352
+2025-08-04 23:56:18 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117299074:  player_id=117299074
+2025-08-04 23:56:18 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115156647:  player_id=115156647
+2025-08-04 23:56:18 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117299074:  player_id=117299074
+2025-08-04 23:56:18 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115156647:  player_id=115156647
+2025-08-04 23:56:19 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117299074:  player_id=117299074
+2025-08-04 23:56:19 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115156647:  player_id=115156647
+2025-08-04 23:56:19 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115156647:  player_id=115156647
+2025-08-04 23:56:19 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117299074:  player_id=117299074
+2025-08-04 23:56:19 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117299074:  player_id=117299074
+2025-08-04 23:56:19 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 117299074. Last error:  player_id=117299074
+2025-08-04 23:56:19 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115156647:  player_id=115156647
+2025-08-04 23:56:19 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 115156647. Last error:  player_id=115156647
+2025-08-04 23:56:20 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117397423:  player_id=117397423
+2025-08-04 23:56:20 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115218662:  player_id=115218662
+2025-08-04 23:56:20 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117397423:  player_id=117397423
+2025-08-04 23:56:20 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115218662:  player_id=115218662
+2025-08-04 23:56:20 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117397423:  player_id=117397423
+2025-08-04 23:56:20 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115218662:  player_id=115218662
+2025-08-04 23:56:20 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117397423:  player_id=117397423
+2025-08-04 23:56:20 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115218662:  player_id=115218662
+2025-08-04 23:56:21 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117397423:  player_id=117397423
+2025-08-04 23:56:21 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 117397423. Last error:  player_id=117397423
+2025-08-04 23:56:21 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115218662:  player_id=115218662
+2025-08-04 23:56:21 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 115218662. Last error:  player_id=115218662
+2025-08-04 23:56:21 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117421795:  player_id=117421795
+2025-08-04 23:56:21 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115238736:  player_id=115238736
+2025-08-04 23:56:21 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117421795:  player_id=117421795
+2025-08-04 23:56:21 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115238736:  player_id=115238736
+2025-08-04 23:56:22 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117421795:  player_id=117421795
+2025-08-04 23:56:22 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115238736:  player_id=115238736
+2025-08-04 23:56:27 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117421795:  player_id=117421795
+2025-08-04 23:56:27 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115238736:  player_id=115238736
+2025-08-04 23:56:32 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117421795:  player_id=117421795
+2025-08-04 23:56:32 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 117421795. Last error:  player_id=117421795
+2025-08-04 23:56:32 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115238736:  player_id=115238736
+2025-08-04 23:56:32 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 115238736. Last error:  player_id=115238736
+2025-08-04 23:56:37 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115284785:  player_id=115284785
+2025-08-04 23:56:37 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117688011:  player_id=117688011
+2025-08-04 23:56:38 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117688011:  player_id=117688011
+2025-08-04 23:56:38 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115284785:  player_id=115284785
+2025-08-04 23:56:38 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115284785:  player_id=115284785
+2025-08-04 23:56:38 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117688011:  player_id=117688011
+2025-08-04 23:56:38 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115284785:  player_id=115284785
+2025-08-04 23:56:38 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117688011:  player_id=117688011
+2025-08-04 23:56:39 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115284785:  player_id=115284785
+2025-08-04 23:56:39 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 115284785. Last error:  player_id=115284785
+2025-08-04 23:56:39 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117688011:  player_id=117688011
+2025-08-04 23:56:39 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 117688011. Last error:  player_id=117688011
+2025-08-04 23:56:39 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115356841:  player_id=115356841
+2025-08-04 23:56:39 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117770849:  player_id=117770849
+2025-08-04 23:56:39 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115356841:  player_id=115356841
+2025-08-04 23:56:39 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117770849:  player_id=117770849
+2025-08-04 23:56:40 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117770849:  player_id=117770849
+2025-08-04 23:56:40 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115356841:  player_id=115356841
+2025-08-04 23:56:40 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117770849:  player_id=117770849
+2025-08-04 23:56:40 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115356841:  player_id=115356841
+2025-08-04 23:56:40 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117770849:  player_id=117770849
+2025-08-04 23:56:40 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 117770849. Last error:  player_id=117770849
+2025-08-04 23:56:40 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115356841:  player_id=115356841
+2025-08-04 23:56:40 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 115356841. Last error:  player_id=115356841
+2025-08-04 23:56:40 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 119319358:  player_id=119319358
+2025-08-04 23:56:40 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115402136:  player_id=115402136
+2025-08-04 23:56:41 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 119319358:  player_id=119319358
+2025-08-04 23:56:41 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115402136:  player_id=115402136
+2025-08-04 23:56:41 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115402136:  player_id=115402136
+2025-08-04 23:56:41 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 119319358:  player_id=119319358
+2025-08-04 23:56:41 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115402136:  player_id=115402136
+2025-08-04 23:56:41 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 119319358:  player_id=119319358
+2025-08-04 23:56:42 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115402136:  player_id=115402136
+2025-08-04 23:56:42 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 115402136. Last error:  player_id=115402136
+2025-08-04 23:56:42 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 119319358:  player_id=119319358
+2025-08-04 23:56:42 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 119319358. Last error:  player_id=119319358
+2025-08-04 23:56:42 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 119343790:  player_id=119343790
+2025-08-04 23:56:42 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115415930:  player_id=115415930
+2025-08-04 23:56:42 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 119343790:  player_id=119343790
+2025-08-04 23:56:42 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115415930:  player_id=115415930
+2025-08-04 23:56:43 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 119343790:  player_id=119343790
+2025-08-04 23:56:43 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115415930:  player_id=115415930
+2025-08-04 23:56:43 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 119343790:  player_id=119343790
+2025-08-04 23:56:43 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115415930:  player_id=115415930
+2025-08-04 23:56:43 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 119343790:  player_id=119343790
+2025-08-04 23:56:43 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 119343790. Last error:  player_id=119343790
+2025-08-04 23:56:43 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115415930:  player_id=115415930
+2025-08-04 23:56:43 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 115415930. Last error:  player_id=115415930
+2025-08-04 23:56:43 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 119376384:  player_id=119376384
+2025-08-04 23:56:44 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115451564:  player_id=115451564
+2025-08-04 23:56:44 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 119376384:  player_id=119376384
+2025-08-04 23:56:44 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115451564:  player_id=115451564
+2025-08-04 23:56:44 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 119376384:  player_id=119376384
+2025-08-04 23:56:44 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115451564:  player_id=115451564
+2025-08-04 23:56:44 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 119376384:  player_id=119376384
+2025-08-04 23:56:44 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115451564:  player_id=115451564
+2025-08-04 23:56:45 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 119376384:  player_id=119376384
+2025-08-04 23:56:45 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 119376384. Last error:  player_id=119376384
+2025-08-04 23:56:45 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115451564:  player_id=115451564
+2025-08-04 23:56:45 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 115451564. Last error:  player_id=115451564
+2025-08-04 23:56:45 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 119409197:  player_id=119409197
+2025-08-04 23:56:45 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115586561:  player_id=115586561
+2025-08-04 23:56:45 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 119409197:  player_id=119409197
+2025-08-04 23:56:45 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115586561:  player_id=115586561
+2025-08-04 23:56:46 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115586561:  player_id=115586561
+2025-08-04 23:56:46 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 119409197:  player_id=119409197
+2025-08-04 23:56:46 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 119409197:  player_id=119409197
+2025-08-04 23:56:46 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115586561:  player_id=115586561
+2025-08-04 23:56:46 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 119409197:  player_id=119409197
+2025-08-04 23:56:46 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 119409197. Last error:  player_id=119409197
+2025-08-04 23:56:46 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 115586561:  player_id=115586561
+2025-08-04 23:56:46 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 115586561. Last error:  player_id=115586561
+2025-08-04 23:56:47 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116008520:  player_id=116008520
+2025-08-04 23:56:47 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 122525724:  player_id=122525724
+2025-08-04 23:56:47 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116008520:  player_id=116008520
+2025-08-04 23:56:47 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 122525724:  player_id=122525724
+2025-08-04 23:56:47 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116008520:  player_id=116008520
+2025-08-04 23:56:47 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 122525724:  player_id=122525724
+2025-08-04 23:56:47 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116008520:  player_id=116008520
+2025-08-04 23:56:47 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 122525724:  player_id=122525724
+2025-08-04 23:56:48 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116008520:  player_id=116008520
+2025-08-04 23:56:48 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 116008520. Last error:  player_id=116008520
+2025-08-04 23:56:48 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 122525724:  player_id=122525724
+2025-08-04 23:56:48 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 122525724. Last error:  player_id=122525724
+2025-08-04 23:56:48 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116068494:  player_id=116068494
+2025-08-04 23:56:48 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 123466994:  player_id=123466994
+2025-08-04 23:56:48 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116068494:  player_id=116068494
+2025-08-04 23:56:48 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 123466994:  player_id=123466994
+2025-08-04 23:56:49 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116068494:  player_id=116068494
+2025-08-04 23:56:49 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 123466994:  player_id=123466994
+2025-08-04 23:56:49 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116068494:  player_id=116068494
+2025-08-04 23:56:49 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 123466994:  player_id=123466994
+2025-08-04 23:56:49 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116068494:  player_id=116068494
+2025-08-04 23:56:49 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 116068494. Last error:  player_id=116068494
+2025-08-04 23:56:49 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 123466994:  player_id=123466994
+2025-08-04 23:56:49 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 123466994. Last error:  player_id=123466994
+2025-08-04 23:56:50 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116307109:  player_id=116307109
+2025-08-04 23:56:50 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 124578024:  player_id=124578024
+2025-08-04 23:56:50 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116307109:  player_id=116307109
+2025-08-04 23:56:50 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 124578024:  player_id=124578024
+2025-08-04 23:56:50 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 124578024:  player_id=124578024
+2025-08-04 23:56:50 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116307109:  player_id=116307109
+2025-08-04 23:56:50 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116307109:  player_id=116307109
+2025-08-04 23:56:50 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 124578024:  player_id=124578024
+2025-08-04 23:56:51 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 124578024:  player_id=124578024
+2025-08-04 23:56:51 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116307109:  player_id=116307109
+2025-08-04 23:56:51 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 116307109. Last error:  player_id=116307109
+2025-08-04 23:56:51 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 124578024. Last error:  player_id=124578024
+2025-08-04 23:56:51 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116324053:  player_id=116324053
+2025-08-04 23:56:51 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 125986570:  player_id=125986570
+2025-08-04 23:56:51 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116324053:  player_id=116324053
+2025-08-04 23:56:51 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 125986570:  player_id=125986570
+2025-08-04 23:56:52 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116324053:  player_id=116324053
+2025-08-04 23:56:52 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 125986570:  player_id=125986570
+2025-08-04 23:56:52 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116324053:  player_id=116324053
+2025-08-04 23:56:52 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 125986570:  player_id=125986570
+2025-08-04 23:56:52 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 125986570:  player_id=125986570
+2025-08-04 23:56:52 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 125986570. Last error:  player_id=125986570
+2025-08-04 23:56:52 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116324053:  player_id=116324053
+2025-08-04 23:56:52 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 116324053. Last error:  player_id=116324053
+2025-08-04 23:56:53 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 130474399:  player_id=130474399
+2025-08-04 23:56:53 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116397865:  player_id=116397865
+2025-08-04 23:56:53 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116397865:  player_id=116397865
+2025-08-04 23:56:53 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 130474399:  player_id=130474399
+2025-08-04 23:56:53 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 130474399:  player_id=130474399
+2025-08-04 23:56:53 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116397865:  player_id=116397865
+2025-08-04 23:56:54 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 130474399:  player_id=130474399
+2025-08-04 23:56:54 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116397865:  player_id=116397865
+2025-08-04 23:56:54 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 130474399:  player_id=130474399
+2025-08-04 23:56:54 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 130474399. Last error:  player_id=130474399
+2025-08-04 23:56:54 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116397865:  player_id=116397865
+2025-08-04 23:56:54 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 116397865. Last error:  player_id=116397865
+2025-08-04 23:56:54 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 131991290:  player_id=131991290
+2025-08-04 23:56:54 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116418526:  player_id=116418526
+2025-08-04 23:56:54 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 131991290:  player_id=131991290
+2025-08-04 23:56:54 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116418526:  player_id=116418526
+2025-08-04 23:56:55 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116418526:  player_id=116418526
+2025-08-04 23:56:55 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 131991290:  player_id=131991290
+2025-08-04 23:56:55 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116418526:  player_id=116418526
+2025-08-04 23:56:55 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 131991290:  player_id=131991290
+2025-08-04 23:56:55 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116418526:  player_id=116418526
+2025-08-04 23:56:55 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 116418526. Last error:  player_id=116418526
+2025-08-04 23:56:55 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 131991290:  player_id=131991290
+2025-08-04 23:56:55 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 131991290. Last error:  player_id=131991290
+2025-08-04 23:56:56 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116549480:  player_id=116549480
+2025-08-04 23:56:56 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 134895827:  player_id=134895827
+2025-08-04 23:56:56 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 134895827:  player_id=134895827
+2025-08-04 23:56:56 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116549480:  player_id=116549480
+2025-08-04 23:56:56 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 134895827:  player_id=134895827
+2025-08-04 23:56:56 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116549480:  player_id=116549480
+2025-08-04 23:56:57 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 134895827:  player_id=134895827
+2025-08-04 23:56:57 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116549480:  player_id=116549480
+2025-08-04 23:56:57 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 134895827:  player_id=134895827
+2025-08-04 23:56:57 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 134895827. Last error:  player_id=134895827
+2025-08-04 23:56:57 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116549480:  player_id=116549480
+2025-08-04 23:56:57 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 116549480. Last error:  player_id=116549480
+2025-08-04 23:56:57 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 149284639:  player_id=149284639
+2025-08-04 23:56:57 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116794789:  player_id=116794789
+2025-08-04 23:56:57 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 149284639:  player_id=149284639
+2025-08-04 23:56:57 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116794789:  player_id=116794789
+2025-08-04 23:56:58 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 149284639:  player_id=149284639
+2025-08-04 23:56:58 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116794789:  player_id=116794789
+2025-08-04 23:56:58 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 149284639:  player_id=149284639
+2025-08-04 23:56:58 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116794789:  player_id=116794789
+2025-08-04 23:56:58 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 149284639:  player_id=149284639
+2025-08-04 23:56:58 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 149284639. Last error:  player_id=149284639
+2025-08-04 23:56:58 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116794789:  player_id=116794789
+2025-08-04 23:56:58 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 116794789. Last error:  player_id=116794789
+2025-08-04 23:56:59 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 149811443:  player_id=149811443
+2025-08-04 23:56:59 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116828054:  player_id=116828054
+2025-08-04 23:56:59 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 149811443:  player_id=149811443
+2025-08-04 23:56:59 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116828054:  player_id=116828054
+2025-08-04 23:56:59 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116828054:  player_id=116828054
+2025-08-04 23:56:59 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 149811443:  player_id=149811443
+2025-08-04 23:57:00 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116828054:  player_id=116828054
+2025-08-04 23:57:00 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 149811443:  player_id=149811443
+2025-08-04 23:57:00 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116828054:  player_id=116828054
+2025-08-04 23:57:00 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 116828054. Last error:  player_id=116828054
+2025-08-04 23:57:00 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 149811443:  player_id=149811443
+2025-08-04 23:57:00 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 149811443. Last error:  player_id=149811443
+2025-08-04 23:57:00 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116910901:  player_id=116910901
+2025-08-04 23:57:00 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 153966828:  player_id=153966828
+2025-08-04 23:57:00 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116910901:  player_id=116910901
+2025-08-04 23:57:00 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 153966828:  player_id=153966828
+2025-08-04 23:57:01 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116910901:  player_id=116910901
+2025-08-04 23:57:01 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 153966828:  player_id=153966828
+2025-08-04 23:57:01 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116910901:  player_id=116910901
+2025-08-04 23:57:01 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 153966828:  player_id=153966828
+2025-08-04 23:57:01 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 116910901:  player_id=116910901
+2025-08-04 23:57:01 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 116910901. Last error:  player_id=116910901
+2025-08-04 23:57:01 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 153966828:  player_id=153966828
+2025-08-04 23:57:01 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 153966828. Last error:  player_id=153966828
+2025-08-04 23:57:02 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117135108:  player_id=117135108
+2025-08-04 23:57:02 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 159506970:  player_id=159506970
+2025-08-04 23:57:02 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117135108:  player_id=117135108
+2025-08-04 23:57:02 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 159506970:  player_id=159506970
+2025-08-04 23:57:02 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117135108:  player_id=117135108
+2025-08-04 23:57:02 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 159506970:  player_id=159506970
+2025-08-04 23:57:03 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117135108:  player_id=117135108
+2025-08-04 23:57:03 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 159506970:  player_id=159506970
+2025-08-04 23:57:03 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117135108:  player_id=117135108
+2025-08-04 23:57:03 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 117135108. Last error:  player_id=117135108
+2025-08-04 23:57:03 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 159506970:  player_id=159506970
+2025-08-04 23:57:03 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 159506970. Last error:  player_id=159506970
+2025-08-04 23:57:03 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117187275:  player_id=117187275
+2025-08-04 23:57:03 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 219503595:  player_id=219503595
+2025-08-04 23:57:03 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117187275:  player_id=117187275
+2025-08-04 23:57:03 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 219503595:  player_id=219503595
+2025-08-04 23:57:04 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117187275:  player_id=117187275
+2025-08-04 23:57:04 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 219503595:  player_id=219503595
+2025-08-04 23:57:04 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117187275:  player_id=117187275
+2025-08-04 23:57:04 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 219503595:  player_id=219503595
+2025-08-04 23:57:04 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 219503595:  player_id=219503595
+2025-08-04 23:57:04 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 219503595. Last error:  player_id=219503595
+2025-08-04 23:57:04 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117187275:  player_id=117187275
+2025-08-04 23:57:04 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 117187275. Last error:  player_id=117187275
+2025-08-04 23:57:05 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117266386:  player_id=117266386
+2025-08-04 23:57:05 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 314015520:  player_id=314015520
+2025-08-04 23:57:05 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 314015520:  player_id=314015520
+2025-08-04 23:57:05 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117266386:  player_id=117266386
+2025-08-04 23:57:05 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 314015520:  player_id=314015520
+2025-08-04 23:57:05 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117266386:  player_id=117266386
+2025-08-04 23:57:06 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 314015520:  player_id=314015520
+2025-08-04 23:57:06 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117266386:  player_id=117266386
+2025-08-04 23:57:06 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 314015520:  player_id=314015520
+2025-08-04 23:57:06 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 314015520. Last error:  player_id=314015520
+2025-08-04 23:57:06 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117266386:  player_id=117266386
+2025-08-04 23:57:06 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 117266386. Last error:  player_id=117266386
+2025-08-04 23:57:06 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 415238120:  player_id=415238120
+2025-08-04 23:57:06 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117281114:  player_id=117281114
+2025-08-04 23:57:06 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 415238120:  player_id=415238120
+2025-08-04 23:57:06 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117281114:  player_id=117281114
+2025-08-04 23:57:07 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 415238120:  player_id=415238120
+2025-08-04 23:57:07 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117281114:  player_id=117281114
+2025-08-04 23:57:07 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 415238120:  player_id=415238120
+2025-08-04 23:57:07 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117281114:  player_id=117281114
+2025-08-04 23:57:07 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 415238120:  player_id=415238120
+2025-08-04 23:57:07 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 415238120. Last error:  player_id=415238120
+2025-08-04 23:57:07 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117281114:  player_id=117281114
+2025-08-04 23:57:07 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 117281114. Last error:  player_id=117281114
+2025-08-04 23:57:08 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117297141:  player_id=117297141
+2025-08-04 23:57:08 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 450136265:  player_id=450136265
+2025-08-04 23:57:08 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117297141:  player_id=117297141
+2025-08-04 23:57:08 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 450136265:  player_id=450136265
+2025-08-04 23:57:08 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117297141:  player_id=117297141
+2025-08-04 23:57:08 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 450136265:  player_id=450136265
+2025-08-04 23:57:09 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 450136265:  player_id=450136265
+2025-08-04 23:57:09 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117297141:  player_id=117297141
+2025-08-04 23:57:09 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 450136265:  player_id=450136265
+2025-08-04 23:57:09 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 450136265. Last error:  player_id=450136265
+2025-08-04 23:57:09 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117297141:  player_id=117297141
+2025-08-04 23:57:09 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 117297141. Last error:  player_id=117297141
+2025-08-04 23:57:09 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117299074:  player_id=117299074
+2025-08-04 23:57:09 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 450431955:  player_id=450431955
+2025-08-04 23:57:09 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117299074:  player_id=117299074
+2025-08-04 23:57:09 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 450431955:  player_id=450431955
+2025-08-04 23:57:10 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 450431955:  player_id=450431955
+2025-08-04 23:57:10 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117299074:  player_id=117299074
+2025-08-04 23:57:10 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117299074:  player_id=117299074
+2025-08-04 23:57:10 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 450431955:  player_id=450431955
+2025-08-04 23:57:10 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117299074:  player_id=117299074
+2025-08-04 23:57:10 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 117299074. Last error:  player_id=117299074
+2025-08-04 23:57:10 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 450431955:  player_id=450431955
+2025-08-04 23:57:10 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 450431955. Last error:  player_id=450431955
+2025-08-04 23:57:11 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117397423:  player_id=117397423
+2025-08-04 23:57:11 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117397423:  player_id=117397423
+2025-08-04 23:57:11 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117397423:  player_id=117397423
+2025-08-04 23:57:12 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117397423:  player_id=117397423
+2025-08-04 23:57:12 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117397423:  player_id=117397423
+2025-08-04 23:57:12 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 117397423. Last error:  player_id=117397423
+2025-08-04 23:57:12 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117421795:  player_id=117421795
+2025-08-04 23:57:13 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117421795:  player_id=117421795
+2025-08-04 23:57:13 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117421795:  player_id=117421795
+2025-08-04 23:57:13 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117421795:  player_id=117421795
+2025-08-04 23:57:13 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117421795:  player_id=117421795
+2025-08-04 23:57:13 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 117421795. Last error:  player_id=117421795
+2025-08-04 23:57:14 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117688011:  player_id=117688011
+2025-08-04 23:57:14 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117688011:  player_id=117688011
+2025-08-04 23:57:14 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117688011:  player_id=117688011
+2025-08-04 23:57:15 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117688011:  player_id=117688011
+2025-08-04 23:57:15 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117688011:  player_id=117688011
+2025-08-04 23:57:15 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 117688011. Last error:  player_id=117688011
+2025-08-04 23:57:15 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117770849:  player_id=117770849
+2025-08-04 23:57:15 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117770849:  player_id=117770849
+2025-08-04 23:57:16 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117770849:  player_id=117770849
+2025-08-04 23:57:16 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117770849:  player_id=117770849
+2025-08-04 23:57:16 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 117770849:  player_id=117770849
+2025-08-04 23:57:16 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 117770849. Last error:  player_id=117770849
+2025-08-04 23:57:17 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 119319358:  player_id=119319358
+2025-08-04 23:57:17 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 119319358:  player_id=119319358
+2025-08-04 23:57:18 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 119319358:  player_id=119319358
+2025-08-04 23:57:18 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 119319358:  player_id=119319358
+2025-08-04 23:57:19 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 119319358:  player_id=119319358
+2025-08-04 23:57:19 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 119319358. Last error:  player_id=119319358
+2025-08-04 23:57:19 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 119343790:  player_id=119343790
+2025-08-04 23:57:19 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 119343790:  player_id=119343790
+2025-08-04 23:57:20 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 119343790:  player_id=119343790
+2025-08-04 23:57:20 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 119343790:  player_id=119343790
+2025-08-04 23:57:20 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 119343790:  player_id=119343790
+2025-08-04 23:57:20 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 119343790. Last error:  player_id=119343790
+2025-08-04 23:57:21 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 119376384:  player_id=119376384
+2025-08-04 23:57:21 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 119376384:  player_id=119376384
+2025-08-04 23:57:21 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 119376384:  player_id=119376384
+2025-08-04 23:57:21 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 119376384:  player_id=119376384
+2025-08-04 23:57:22 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 119376384:  player_id=119376384
+2025-08-04 23:57:22 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 119376384. Last error:  player_id=119376384
+2025-08-04 23:57:22 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 119409197:  player_id=119409197
+2025-08-04 23:57:22 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 119409197:  player_id=119409197
+2025-08-04 23:57:23 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 119409197:  player_id=119409197
+2025-08-04 23:57:24 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 119409197:  player_id=119409197
+2025-08-04 23:57:24 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 119409197:  player_id=119409197
+2025-08-04 23:57:24 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 119409197. Last error:  player_id=119409197
+2025-08-04 23:57:24 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 122525724:  player_id=122525724
+2025-08-04 23:57:25 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 122525724:  player_id=122525724
+2025-08-04 23:57:26 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 122525724:  player_id=122525724
+2025-08-04 23:57:26 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 122525724:  player_id=122525724
+2025-08-04 23:57:27 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 122525724:  player_id=122525724
+2025-08-04 23:57:27 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 122525724. Last error:  player_id=122525724
+2025-08-04 23:57:27 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 123466994:  player_id=123466994
+2025-08-04 23:57:28 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 123466994:  player_id=123466994
+2025-08-04 23:57:28 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 123466994:  player_id=123466994
+2025-08-04 23:57:29 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 123466994:  player_id=123466994
+2025-08-04 23:57:29 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 123466994:  player_id=123466994
+2025-08-04 23:57:29 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 123466994. Last error:  player_id=123466994
+2025-08-04 23:57:30 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 124578024:  player_id=124578024
+2025-08-04 23:57:30 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 124578024:  player_id=124578024
+2025-08-04 23:57:30 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 124578024:  player_id=124578024
+2025-08-04 23:57:31 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 124578024:  player_id=124578024
+2025-08-04 23:57:32 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 124578024:  player_id=124578024
+2025-08-04 23:57:32 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 124578024. Last error:  player_id=124578024
+2025-08-04 23:57:32 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 125986570:  player_id=125986570
+2025-08-04 23:57:33 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 125986570:  player_id=125986570
+2025-08-04 23:57:33 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 125986570:  player_id=125986570
+2025-08-04 23:57:34 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 125986570:  player_id=125986570
+2025-08-04 23:57:34 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 125986570:  player_id=125986570
+2025-08-04 23:57:34 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 125986570. Last error:  player_id=125986570
+2025-08-04 23:57:34 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 130474399:  player_id=130474399
+2025-08-04 23:57:34 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 130474399:  player_id=130474399
+2025-08-04 23:57:35 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 130474399:  player_id=130474399
+2025-08-04 23:57:35 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 130474399:  player_id=130474399
+2025-08-04 23:57:36 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 130474399:  player_id=130474399
+2025-08-04 23:57:36 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 130474399. Last error:  player_id=130474399
+2025-08-04 23:57:36 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 131991290:  player_id=131991290
+2025-08-04 23:57:37 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 131991290:  player_id=131991290
+2025-08-04 23:57:37 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 131991290:  player_id=131991290
+2025-08-04 23:57:37 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 131991290:  player_id=131991290
+2025-08-04 23:57:37 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 131991290:  player_id=131991290
+2025-08-04 23:57:37 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 131991290. Last error:  player_id=131991290
+2025-08-04 23:57:38 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 134895827:  player_id=134895827
+2025-08-04 23:57:38 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 134895827:  player_id=134895827
+2025-08-04 23:57:38 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 134895827:  player_id=134895827
+2025-08-04 23:57:39 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 134895827:  player_id=134895827
+2025-08-04 23:57:39 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 134895827:  player_id=134895827
+2025-08-04 23:57:39 - MAX_RETRIES triggered: error=Max retries (5) reached for player ID 134895827. Last error:  player_id=134895827
+2025-08-04 23:57:43 - UNEXPECTED_ERROR triggered: error=Unexpected error for player ID 149284639:  player_id=149284639
+2025-08-05 09:09:11 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-08-05 09:09:14 - Player Data Updated triggered: player_id=100744932 old_name=Black _Horse ᵀᴮᴰ new_name=Black _Horse ᵀᴮᴰ old_state=786 new_state=786 old_furnance_level=57 new_furnance_level=58
+2025-08-05 09:09:19 - Player Data Updated triggered: player_id=106676230 old_name=Lord w7w7 new_name=Lord w7w7 old_state=786 new_state=786 old_furnance_level=56 new_furnance_level=57
+2025-08-05 09:09:20 - RATE_LIMIT triggered: player_id=111045896 retry_after=52 attempt=1
+2025-08-05 09:10:16 - Player Data Updated triggered: player_id=113992206 old_name=FranzHermann new_name=FranzHermann old_state=786 new_state=786 old_furnance_level=73 new_furnance_level=74
+2025-08-05 09:10:23 - RATE_LIMIT triggered: player_id=115451564 retry_after=50 attempt=1
+2025-08-05 09:11:23 - RATE_LIMIT triggered: player_id=130474399 retry_after=52 attempt=1
+2025-08-05 09:12:18 - Player Data Updated triggered: player_id=131991290 old_name=Fᵉᵃᵗʰ2P new_name=Feath Is On Fire old_state=786 new_state=786 old_furnance_level=60 new_furnance_level=60
+2025-08-05 09:12:21 - Player Data Updated triggered: player_id=415238120 old_name=ZaMu D_O new_name=Atalin old_state=786 new_state=786 old_furnance_level=24 new_furnance_level=24
+2025-08-05 22:29:42 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-08-05 22:29:50 - RATE_LIMIT triggered: player_id=111045896 retry_after=54 attempt=1
+2025-08-05 22:30:11 - RATE_LIMIT triggered: player_id=50349067 retry_after=32 attempt=1
+2025-08-05 22:30:46 - Player Data Updated triggered: player_id=113350675 old_name=~Saan~ new_name=~Saan~ old_state=786 new_state=786 old_furnance_level=59 new_furnance_level=60
+2025-08-05 22:30:51 - RATE_LIMIT triggered: player_id=115284785 retry_after=53 attempt=1
+2025-08-05 22:30:52 - RATE_LIMIT triggered: player_id=51854004 retry_after=52 attempt=1
+2025-08-05 22:31:52 - Player Data Updated triggered: player_id=117297141 old_name=NABITaZABIT new_name=NABITaZABIT old_state=786 new_state=786 old_furnance_level=71 new_furnance_level=72
+2025-08-05 22:31:53 - RATE_LIMIT triggered: player_id=117770849 retry_after=52 attempt=1
+2025-08-05 22:31:56 - RATE_LIMIT triggered: player_id=87202075 retry_after=49 attempt=1
+2025-08-05 22:32:51 - Player Data Updated triggered: player_id=149284639 old_name=Bebe new_name=Bebe old_state=786 new_state=786 old_furnance_level=54 new_furnance_level=55
+2025-08-05 22:33:03 - RATE_LIMIT triggered: player_id=101826069 retry_after=43 attempt=1
+2025-08-06 10:55:38 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-08-06 10:55:39 - Thread deleted triggered: created_on=2025-07-30 15:15:50.640000+00:00
+2025-08-06 10:55:40 - Player Data Updated triggered: player_id=51854004 old_name=Noone new_name=Noone old_state=786 new_state=786 old_furnance_level=74 new_furnance_level=75
+2025-08-06 10:55:47 - RATE_LIMIT triggered: player_id=111045896 retry_after=52 attempt=1
+2025-08-06 10:56:45 - Player Data Updated triggered: player_id=114857746 old_name=DarkKnightAUT new_name=LöwenherzAUT old_state=786 new_state=786 old_furnance_level=76 new_furnance_level=76
+2025-08-06 10:56:47 - Player Data Updated triggered: player_id=115356841 old_name=Revenga new_name=Revenga old_state=786 new_state=786 old_furnance_level=69 new_furnance_level=70
+2025-08-06 10:56:48 - RATE_LIMIT triggered: player_id=115451564 retry_after=52 attempt=1
+2025-08-06 10:57:41 - Player Data Updated triggered: player_id=115451564 old_name=11_TONI new_name=11_TONI old_state=786 new_state=786 old_furnance_level=67 new_furnance_level=68
+2025-08-06 10:57:47 - RATE_LIMIT triggered: player_id=130474399 retry_after=54 attempt=1
+2025-08-07 11:34:42 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-08-07 11:34:47 - Player Data Updated triggered: player_id=102878546 old_name=G3N0 new_name=G3N0 old_state=786 new_state=786 old_furnance_level=68 new_furnance_level=69
+2025-08-07 11:34:50 - Player Data Updated triggered: player_id=105168911 old_name=SpiriduŞ new_name=SpiriduŞ old_state=786 new_state=786 old_furnance_level=60 new_furnance_level=61
+2025-08-07 11:34:53 - RATE_LIMIT triggered: player_id=111045896 retry_after=51 attempt=1
+2025-08-07 11:35:47 - Player Data Updated triggered: player_id=113452450 old_name=HomeMouse new_name=HomeMouse old_state=786 new_state=786 old_furnance_level=61 new_furnance_level=62
+2025-08-07 11:35:52 - Player Data Updated triggered: player_id=114857746 old_name=LöwenherzAUT new_name=DarkKnightAUT old_state=786 new_state=786 old_furnance_level=76 new_furnance_level=76
+2025-08-07 11:35:53 - Player Data Updated triggered: player_id=115156647 old_name=Black_Dragon new_name=Black_Dragon old_state=786 new_state=786 old_furnance_level=61 new_furnance_level=62
+2025-08-07 11:35:54 - RATE_LIMIT triggered: player_id=115451564 retry_after=51 attempt=1
+2025-08-07 11:36:56 - Player Data Updated triggered: player_id=122525724 old_name=S2Luv new_name=S2Luv old_state=786 new_state=786 old_furnance_level=70 new_furnance_level=71
+2025-08-07 11:36:57 - RATE_LIMIT triggered: player_id=130474399 retry_after=50 attempt=1
+2025-08-07 11:37:51 - Player Data Updated triggered: player_id=159506970 old_name=Mini_ʳᵃᶠᵗᵉˡ new_name=Mini_ʳᵃᶠᵗᵉˡ old_state=786 new_state=786 old_furnance_level=46 new_furnance_level=47
+2025-08-08 11:50:07 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-08-08 11:50:09 - Thread deleted triggered: created_on=2025-08-01 15:17:47.734000+00:00
+2025-08-08 11:50:09 - Thread deleted triggered: created_on=2025-08-01 16:12:06.386000+00:00
+2025-08-08 11:50:18 - RATE_LIMIT triggered: player_id=111045896 retry_after=50 attempt=1
+2025-08-08 11:51:13 - Player Data Updated triggered: player_id=114894787 old_name=밤양갱 new_name=밤양갱 old_state=786 new_state=786 old_furnance_level=71 new_furnance_level=72
+2025-08-08 11:51:16 - RATE_LIMIT triggered: player_id=115451564 retry_after=53 attempt=1
+2025-08-08 11:52:19 - RATE_LIMIT triggered: player_id=130474399 retry_after=51 attempt=1
+2025-08-08 11:53:14 - Player Data Updated triggered: player_id=219503595 old_name=Mini Landi new_name=Lord 6969 old_state=786 new_state=786 old_furnance_level=30 new_furnance_level=30
+2025-08-08 11:53:14 - Player Data Updated triggered: player_id=415238120 old_name=Atalin new_name=Iord415238120 old_state=786 new_state=786 old_furnance_level=24 new_furnance_level=24
+2025-08-09 12:34:54 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-08-09 12:35:02 - Player Data Updated triggered: player_id=104513373 old_name=Ataline new_name=Toastzillaᵗᵃ old_state=786 new_state=786 old_furnance_level=70 new_furnance_level=70
+2025-08-09 12:35:03 - Player Data Updated triggered: player_id=104611744 old_name=кιѕѕумιѕѕу new_name=ᵐᶦˢˢBreadlyKISS old_state=786 new_state=786 old_furnance_level=75 new_furnance_level=75
+2025-08-09 12:35:03 - Player Data Updated triggered: player_id=104939026 old_name=§Mando§ new_name=§Mando§ old_state=786 new_state=786 old_furnance_level=67 new_furnance_level=68
+2025-08-09 12:35:05 - RATE_LIMIT triggered: player_id=111045896 retry_after=50 attempt=1
+2025-08-09 12:36:03 - RATE_LIMIT triggered: player_id=115451564 retry_after=52 attempt=1
+2025-08-09 12:37:00 - Player Data Updated triggered: player_id=116910901 old_name=Elxu new_name=Elxu old_state=786 new_state=786 old_furnance_level=69 new_furnance_level=70
+2025-08-09 12:37:01 - Player Data Updated triggered: player_id=117688011 old_name=Brontoloneᴰᴵᴼ new_name=Brontoloneᴰᴵᴼ old_state=786 new_state=786 old_furnance_level=59 new_furnance_level=60
+2025-08-09 12:37:02 - Player Data Updated triggered: player_id=119319358 old_name=P O I S O N new_name=Poison vs Toast old_state=786 new_state=786 old_furnance_level=70 new_furnance_level=70
+2025-08-09 12:37:02 - Player Data Updated triggered: player_id=119343790 old_name=Connar new_name=LoafOfConnar old_state=786 new_state=786 old_furnance_level=75 new_furnance_level=75
+2025-08-09 12:37:04 - RATE_LIMIT triggered: player_id=130474399 retry_after=52 attempt=1
+2025-08-09 12:37:59 - Player Data Updated triggered: player_id=159506970 old_name=Mini_ʳᵃᶠᵗᵉˡ new_name=Mini_ʳᵃᶠᵗᵉˡ old_state=786 new_state=786 old_furnance_level=47 new_furnance_level=48
+2025-08-09 17:07:06 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-08-09 17:07:07 - Thread deleted triggered: created_on=2025-08-02 20:32:43.141000+00:00
+2025-08-09 17:07:08 - Player Data Updated triggered: player_id=51807757 old_name=ᚠᚢᚾᛁ new_name=ᚠᚢᚾᛁ old_state=786 new_state=786 old_furnance_level=70 new_furnance_level=71
+2025-08-09 17:07:16 - RATE_LIMIT triggered: player_id=111045896 retry_after=52 attempt=1
+2025-08-09 17:08:18 - RATE_LIMIT triggered: player_id=115451564 retry_after=50 attempt=1
+2025-08-09 17:09:14 - RATE_LIMIT triggered: player_id=130474399 retry_after=55 attempt=1
+2025-08-09 17:10:12 - Player Data Updated triggered: player_id=314015520 old_name=hubnut new_name=Cream'D on BORKd old_state=786 new_state=786 old_furnance_level=58 new_furnance_level=58
+2025-08-09 18:02:54 - RATE_LIMIT triggered: player_id=109304195 retry_after=50 attempt=1
+2025-08-09 18:03:22 - RATE_LIMIT triggered: player_id=50349067 retry_after=22 attempt=1
+2025-08-09 18:03:51 - RATE_LIMIT triggered: player_id=93148850 retry_after=54 attempt=1
+2025-08-09 18:03:51 - RATE_LIMIT triggered: player_id=114894787 retry_after=54 attempt=1
+2025-08-09 18:03:59 - RATE_LIMIT triggered: player_id=50349067 retry_after=46 attempt=1
+2025-08-09 18:04:49 - RATE_LIMIT triggered: player_id=116068494 retry_after=57 attempt=1
+2025-08-09 18:04:49 - RATE_LIMIT triggered: player_id=103071627 retry_after=57 attempt=1
+2025-08-09 18:04:50 - RATE_LIMIT triggered: player_id=50349067 retry_after=56 attempt=1
+2025-08-09 18:05:49 - RATE_LIMIT triggered: player_id=102235744 retry_after=58 attempt=1
+2025-08-09 18:05:49 - RATE_LIMIT triggered: player_id=117187275 retry_after=58 attempt=1
+2025-08-09 18:05:49 - RATE_LIMIT triggered: player_id=109307083 retry_after=58 attempt=1
+2025-08-09 18:06:51 - RATE_LIMIT triggered: player_id=103481315 retry_after=57 attempt=1
+2025-08-09 18:06:51 - RATE_LIMIT triggered: player_id=113962039 retry_after=57 attempt=1
+2025-08-09 18:06:51 - RATE_LIMIT triggered: player_id=119343790 retry_after=57 attempt=1
+2025-08-09 18:07:51 - RATE_LIMIT triggered: player_id=114857746 retry_after=58 attempt=1
+2025-08-09 18:07:51 - RATE_LIMIT triggered: player_id=149284639 retry_after=58 attempt=1
+2025-08-09 18:07:51 - RATE_LIMIT triggered: player_id=111045896 retry_after=58 attempt=1
+2025-08-09 18:08:53 - RATE_LIMIT triggered: player_id=113992206 retry_after=58 attempt=1
+2025-08-09 18:08:53 - RATE_LIMIT triggered: player_id=115451564 retry_after=58 attempt=1
+2025-08-09 18:09:55 - RATE_LIMIT triggered: player_id=117281114 retry_after=57 attempt=1
+2025-08-09 18:09:55 - RATE_LIMIT triggered: player_id=115238736 retry_after=57 attempt=1
+2025-08-09 18:11:00 - RATE_LIMIT triggered: player_id=116828054 retry_after=53 attempt=1
+2025-08-09 18:11:00 - RATE_LIMIT triggered: player_id=130474399 retry_after=53 attempt=1
+2025-08-09 18:11:58 - RATE_LIMIT triggered: player_id=124578024 retry_after=56 attempt=1
+2025-08-10 20:16:32 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-08-10 20:16:38 - Player Data Updated triggered: player_id=102923783 old_name=Liv new_name=Liv old_state=786 new_state=786 old_furnance_level=79 new_furnance_level=80
+2025-08-10 20:16:40 - Player Data Updated triggered: player_id=106676230 old_name=Lord w7w7 new_name=Lord w7w7 old_state=786 new_state=786 old_furnance_level=57 new_furnance_level=58
+2025-08-10 20:16:41 - RATE_LIMIT triggered: player_id=111045896 retry_after=52 attempt=1
+2025-08-10 20:17:36 - Player Data Updated triggered: player_id=112502064 old_name=Lady Lysandra new_name=Lady Lysandra old_state=786 new_state=786 old_furnance_level=75 new_furnance_level=76
+2025-08-10 20:17:37 - Player Data Updated triggered: player_id=113813337 old_name=Knightmare new_name=Knightmare old_state=786 new_state=786 old_furnance_level=77 new_furnance_level=79
+2025-08-10 20:17:42 - Player Data Updated triggered: player_id=115238736 old_name=BORKborkBORKd new_name=BORKneedNEWhome old_state=786 new_state=786 old_furnance_level=80 new_furnance_level=80
+2025-08-10 20:17:42 - Player Data Updated triggered: player_id=115402136 old_name=SaM D new_name=SaM D old_state=786 new_state=786 old_furnance_level=60 new_furnance_level=61
+2025-08-10 20:17:42 - Player Data Updated triggered: player_id=115415930 old_name=Mia88ᴰᴵᴼ new_name=Mia88ᴰᴵᴼ old_state=786 new_state=786 old_furnance_level=70 new_furnance_level=71
+2025-08-10 20:17:43 - RATE_LIMIT triggered: player_id=115451564 retry_after=51 attempt=1
+2025-08-10 20:18:35 - Player Data Updated triggered: player_id=115451564 old_name=11_TONI new_name=11_TONI old_state=786 new_state=786 old_furnance_level=68 new_furnance_level=69
+2025-08-10 20:18:35 - Player Data Updated triggered: player_id=115586561 old_name=Jess⠀ new_name=Jess⠀ old_state=786 new_state=786 old_furnance_level=67 new_furnance_level=68
+2025-08-10 20:18:37 - Player Data Updated triggered: player_id=116549480 old_name=CakeMonster new_name=CakeMonster old_state=786 new_state=786 old_furnance_level=60 new_furnance_level=61
+2025-08-10 20:18:37 - Player Data Updated triggered: player_id=116794789 old_name=Lady Feral new_name=Lady Toasted old_state=786 new_state=786 old_furnance_level=66 new_furnance_level=66
+2025-08-10 20:18:38 - Player Data Updated triggered: player_id=117299074 old_name=Pat new_name=Pat old_state=786 new_state=786 old_furnance_level=71 new_furnance_level=75
+2025-08-10 20:18:40 - Player Data Updated triggered: player_id=119409197 old_name=Dheya new_name=Dheya old_state=786 new_state=786 old_furnance_level=73 new_furnance_level=75
+2025-08-10 20:18:41 - RATE_LIMIT triggered: player_id=130474399 retry_after=54 attempt=1
+2025-08-10 20:19:37 - Player Data Updated triggered: player_id=131991290 old_name=Feath Is On Fire new_name=Feath Is On Fire old_state=786 new_state=786 old_furnance_level=60 new_furnance_level=63
+2025-08-10 20:19:40 - Player Data Updated triggered: player_id=159506970 old_name=Mini_ʳᵃᶠᵗᵉˡ new_name=GOD_GDʳᵃᶠᵗ old_state=786 new_state=786 old_furnance_level=48 new_furnance_level=49
+2025-08-10 20:35:15 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-08-10 20:35:24 - RATE_LIMIT triggered: player_id=111045896 retry_after=53 attempt=1
+2025-08-10 20:36:27 - RATE_LIMIT triggered: player_id=115451564 retry_after=51 attempt=1
+2025-08-10 20:37:29 - RATE_LIMIT triggered: player_id=130474399 retry_after=50 attempt=1
+2025-08-11 10:05:33 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-08-11 10:05:35 - Player Data Updated triggered: player_id=51807757 old_name=ᚠᚢᚾᛁ new_name=ᚠᚢᚾᛁ old_state=786 new_state=786 old_furnance_level=71 new_furnance_level=72
+2025-08-11 10:05:37 - Player Data Updated triggered: player_id=102235744 old_name=Šefica new_name=Šefica old_state=786 new_state=786 old_furnance_level=75 new_furnance_level=77
+2025-08-11 10:05:38 - Player Data Updated triggered: player_id=102334188 old_name=SHREKⱽᵉᴺᵒᴹ new_name=SHREKⱽᵉᴺᵒᴹ old_state=786 new_state=786 old_furnance_level=65 new_furnance_level=68
+2025-08-11 10:05:38 - Player Data Updated triggered: player_id=102776734 old_name=Landi new_name=Landi old_state=786 new_state=786 old_furnance_level=72 new_furnance_level=80
+2025-08-11 10:05:39 - Player Data Updated triggered: player_id=103481315 old_name=OnizukaGTO new_name=OnizukaGTO old_state=786 new_state=786 old_furnance_level=70 new_furnance_level=73
+2025-08-11 10:05:39 - Player Data Updated triggered: player_id=104939026 old_name=§Mando§ new_name=§Mando§ old_state=786 new_state=786 old_furnance_level=68 new_furnance_level=70
+2025-08-11 10:05:41 - RATE_LIMIT triggered: player_id=111045896 retry_after=53 attempt=1
+2025-08-11 10:06:36 - Player Data Updated triggered: player_id=113410877 old_name=MKR new_name=MKR old_state=786 new_state=786 old_furnance_level=75 new_furnance_level=76
+2025-08-11 10:06:38 - Player Data Updated triggered: player_id=114284407 old_name=►Lady Osᴷᴬᴷᴬ new_name=►Lady Osᴷᴬᴷᴬ old_state=786 new_state=786 old_furnance_level=69 new_furnance_level=70
+2025-08-11 10:06:40 - Player Data Updated triggered: player_id=114857746 old_name=DarkKnightAUT new_name=DarkKnightAUT old_state=786 new_state=786 old_furnance_level=76 new_furnance_level=80
+2025-08-11 10:06:41 - Player Data Updated triggered: player_id=115238736 old_name=BORKneedNEWhome new_name=BORKneedNEWstate old_state=786 new_state=786 old_furnance_level=80 new_furnance_level=80
+2025-08-11 10:06:43 - RATE_LIMIT triggered: player_id=115451564 retry_after=52 attempt=1
+2025-08-11 10:07:37 - Player Data Updated triggered: player_id=116418526 old_name=Curly Sue ᵀᴮᴰ new_name=Curly Sue ᵀᴮᴰ old_state=786 new_state=786 old_furnance_level=65 new_furnance_level=68
+2025-08-11 10:07:37 - Player Data Updated triggered: player_id=116794789 old_name=Lady Toasted new_name=Lady Toasted old_state=786 new_state=786 old_furnance_level=66 new_furnance_level=69
+2025-08-11 10:07:39 - Player Data Updated triggered: player_id=117397423 old_name=Serenity new_name=Serenity old_state=786 new_state=786 old_furnance_level=70 new_furnance_level=72
+2025-08-11 10:07:41 - Player Data Updated triggered: player_id=123466994 old_name=Sky Reacher new_name=Sky Reacher old_state=786 new_state=786 old_furnance_level=67 new_furnance_level=69
+2025-08-11 10:07:42 - RATE_LIMIT triggered: player_id=130474399 retry_after=54 attempt=1
+2025-08-11 10:08:38 - Player Data Updated triggered: player_id=131991290 old_name=Feath Is On Fire new_name=FeathGoWith Bork old_state=786 new_state=786 old_furnance_level=63 new_furnance_level=63
+2025-08-11 10:08:39 - Player Data Updated triggered: player_id=159506970 old_name=GOD_GDʳᵃᶠᵗ new_name=GOD_GDʳᵃᶠᵗ old_state=786 new_state=786 old_furnance_level=49 new_furnance_level=50
+2025-08-11 10:08:39 - Player Data Updated triggered: player_id=314015520 old_name=Cream'D on BORKd new_name=Cream'D on BORKd old_state=786 new_state=786 old_furnance_level=58 new_furnance_level=60
+2025-08-12 08:36:45 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-08-12 08:36:47 - Player Data Updated triggered: player_id=87202075 old_name=GodOfJamz new_name=GodOfJamz old_state=786 new_state=786 old_furnance_level=68 new_furnance_level=69
+2025-08-12 08:36:50 - Player Data Updated triggered: player_id=103071627 old_name=KoBBi new_name=KoBBi old_state=786 new_state=786 old_furnance_level=76 new_furnance_level=78
+2025-08-12 08:36:51 - Player Data Updated triggered: player_id=105168911 old_name=SpiriduŞ new_name=SpiriduŞ old_state=786 new_state=786 old_furnance_level=61 new_furnance_level=62
+2025-08-12 08:36:52 - RATE_LIMIT triggered: player_id=111045896 retry_after=54 attempt=1
+2025-08-12 08:37:51 - Player Data Updated triggered: player_id=113962039 old_name=Laffe new_name=Laffe old_state=786 new_state=786 old_furnance_level=70 new_furnance_level=75
+2025-08-12 08:37:57 - RATE_LIMIT triggered: player_id=115451564 retry_after=51 attempt=1
+2025-08-12 08:38:24 - RATE_LIMIT triggered: player_id=50349067 retry_after=24 attempt=1
+2025-08-12 08:38:52 - Player Data Updated triggered: player_id=117187275 old_name=Aigorin new_name=Aigorin old_state=786 new_state=786 old_furnance_level=71 new_furnance_level=73
+2025-08-12 08:38:54 - Player Data Updated triggered: player_id=117397423 old_name=Serenity new_name=Serenity old_state=786 new_state=786 old_furnance_level=72 new_furnance_level=74
+2025-08-12 08:38:54 - Player Data Updated triggered: player_id=117421795 old_name=Lady۝Coke new_name=Lady۝Coke old_state=786 new_state=786 old_furnance_level=71 new_furnance_level=73
+2025-08-12 08:38:54 - Player Data Updated triggered: player_id=119343790 old_name=LoafOfConnar new_name=LoafOfConnar old_state=786 new_state=786 old_furnance_level=75 new_furnance_level=76
+2025-08-12 08:38:55 - Player Data Updated triggered: player_id=119376384 old_name=๑Raftel๑ new_name=๑Raftel๑ old_state=786 new_state=786 old_furnance_level=65 new_furnance_level=66
+2025-08-12 08:38:55 - RATE_LIMIT triggered: player_id=122525724 retry_after=53 attempt=1
+2025-08-12 08:38:55 - RATE_LIMIT triggered: player_id=51854004 retry_after=53 attempt=1
+2025-08-12 08:40:16 - RATE_LIMIT triggered: player_id=101088874 retry_after=33 attempt=1
+2025-08-12 08:44:48 - RATE_LIMIT triggered: player_id=115218662 retry_after=3 attempt=1
+2025-08-12 08:45:49 - RATE_LIMIT triggered: player_id=116418526 retry_after=3 attempt=1
+2025-08-12 08:47:54 - RATE_LIMIT triggered: player_id=130474399 retry_after=0 attempt=1
+2025-08-12 20:56:18 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-08-12 20:56:27 - Player Data Updated triggered: player_id=102334188 old_name=SHREKⱽᵉᴺᵒᴹ new_name=VeNoMᵀᴮᴰ old_state=786 new_state=786 old_furnance_level=68 new_furnance_level=68
+2025-08-12 20:56:43 - RATE_LIMIT triggered: player_id=111045896 retry_after=36 attempt=1
+2025-08-12 20:57:24 - Player Data Updated triggered: player_id=113813337 old_name=Knightmare new_name=El Yeasto old_state=786 new_state=786 old_furnance_level=79 new_furnance_level=79
+2025-08-12 20:57:28 - RATE_LIMIT triggered: player_id=115451564 retry_after=52 attempt=1
+2025-08-12 20:57:34 - RATE_LIMIT triggered: player_id=50349067 retry_after=47 attempt=1
+2025-08-12 20:58:25 - Player Data Updated triggered: player_id=116910901 old_name=Elxu new_name=El Body Part old_state=786 new_state=786 old_furnance_level=70 new_furnance_level=70
+2025-08-12 20:58:28 - RATE_LIMIT triggered: player_id=119376384 retry_after=54 attempt=1
+2025-08-12 20:58:28 - RATE_LIMIT triggered: player_id=51854004 retry_after=53 attempt=1
+2025-08-12 20:58:28 - RATE_LIMIT triggered: player_id=51807757 retry_after=53 attempt=1
+2025-08-12 20:59:35 - RATE_LIMIT triggered: player_id=87202075 retry_after=46 attempt=1
+2025-08-12 20:59:37 - RATE_LIMIT triggered: player_id=87202075 retry_after=44 attempt=1
+2025-08-12 21:00:57 - RATE_LIMIT triggered: player_id=102235744 retry_after=25 attempt=1
+2025-08-12 21:01:00 - RATE_LIMIT triggered: player_id=101088874 retry_after=22 attempt=1
+2025-08-12 21:02:02 - RATE_LIMIT triggered: player_id=102776734 retry_after=21 attempt=1
+2025-08-12 21:02:04 - RATE_LIMIT triggered: player_id=102334188 retry_after=19 attempt=1
+2025-08-12 21:02:58 - RATE_LIMIT triggered: player_id=103071627 retry_after=27 attempt=1
+2025-08-12 21:03:00 - RATE_LIMIT triggered: player_id=104611744 retry_after=24 attempt=1
+2025-08-12 21:04:02 - RATE_LIMIT triggered: player_id=109304195 retry_after=23 attempt=1
+2025-08-12 21:04:06 - RATE_LIMIT triggered: player_id=105824288 retry_after=19 attempt=1
+2025-08-12 21:05:08 - RATE_LIMIT triggered: player_id=113350675 retry_after=19 attempt=1
+2025-08-12 21:05:08 - RATE_LIMIT triggered: player_id=112335287 retry_after=19 attempt=1
+2025-08-12 21:06:09 - RATE_LIMIT triggered: player_id=113962039 retry_after=21 attempt=1
+2025-08-12 21:06:09 - RATE_LIMIT triggered: player_id=113825497 retry_after=21 attempt=1
+2025-08-12 21:07:14 - RATE_LIMIT triggered: player_id=114208275 retry_after=17 attempt=1
+2025-08-12 21:07:14 - RATE_LIMIT triggered: player_id=114537746 retry_after=17 attempt=1
+2025-08-12 21:08:10 - RATE_LIMIT triggered: player_id=114857746 retry_after=23 attempt=1
+2025-08-12 21:08:11 - RATE_LIMIT triggered: player_id=115156647 retry_after=23 attempt=1
+2025-08-12 21:09:12 - RATE_LIMIT triggered: player_id=115284785 retry_after=24 attempt=1
+2025-08-12 21:09:13 - RATE_LIMIT triggered: player_id=115415930 retry_after=22 attempt=1
+2025-08-12 21:10:16 - RATE_LIMIT triggered: player_id=116324053 retry_after=20 attempt=1
+2025-08-12 21:10:18 - RATE_LIMIT triggered: player_id=116008520 retry_after=18 attempt=1
+2025-08-12 21:11:28 - RATE_LIMIT triggered: player_id=116910901 retry_after=10 attempt=1
+2025-08-12 21:11:30 - RATE_LIMIT triggered: player_id=116418526 retry_after=7 attempt=1
+2025-08-12 21:12:17 - RATE_LIMIT triggered: player_id=117187275 retry_after=21 attempt=1
+2025-08-12 21:12:18 - RATE_LIMIT triggered: player_id=117299074 retry_after=20 attempt=1
+2025-08-12 21:13:15 - RATE_LIMIT triggered: player_id=119376384 retry_after=24 attempt=1
+2025-08-12 21:13:16 - RATE_LIMIT triggered: player_id=117688011 retry_after=23 attempt=1
+2025-08-12 21:14:15 - RATE_LIMIT triggered: player_id=122525724 retry_after=25 attempt=1
+2025-08-12 21:14:16 - RATE_LIMIT triggered: player_id=130474399 retry_after=23 attempt=1
+2025-08-12 21:15:08 - RATE_LIMIT triggered: player_id=134895827 retry_after=32 attempt=1
+2025-08-12 21:15:09 - RATE_LIMIT triggered: player_id=219503595 retry_after=31 attempt=1
+2025-08-12 21:16:13 - RATE_LIMIT triggered: player_id=415238120 retry_after=28 attempt=1
+2025-08-12 21:16:14 - RATE_LIMIT triggered: player_id=105168911 retry_after=27 attempt=1
+2025-08-12 21:17:21 - RATE_LIMIT triggered: player_id=117770849 retry_after=22 attempt=1
+2025-08-14 14:08:41 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-08-14 14:08:41 - Thread deleted triggered: created_on=2025-08-06 04:30:10.448000+00:00
+2025-08-14 14:08:49 - RATE_LIMIT triggered: player_id=111045896 retry_after=52 attempt=1
+2025-08-14 14:09:43 - Player Data Updated triggered: player_id=113452450 old_name=HomeMouse new_name=HomeMouse old_state=786 new_state=786 old_furnance_level=62 new_furnance_level=63
+2025-08-14 14:09:49 - RATE_LIMIT triggered: player_id=115451564 retry_after=53 attempt=1
+2025-08-14 14:10:47 - Player Data Updated triggered: player_id=116794789 old_name=Lady Toasted new_name=Lady Feral old_state=786 new_state=786 old_furnance_level=69 new_furnance_level=69
+2025-08-14 14:10:53 - RATE_LIMIT triggered: player_id=130474399 retry_after=50 attempt=1
+2025-08-14 14:10:55 - RATE_LIMIT triggered: player_id=50349067 retry_after=48 attempt=1
+2025-08-14 14:11:46 - Player Data Updated triggered: player_id=219503595 old_name=Lord 6969 new_name=Allgumsnoteeth old_state=786 new_state=786 old_furnance_level=30 new_furnance_level=30
+2025-08-14 14:12:17 - RATE_LIMIT triggered: player_id=101088874 retry_after=26 attempt=1
+2025-09-04 20:15:34 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-09-04 20:15:35 - Thread deleted triggered: created_on=2025-08-12 14:38:22.977000+00:00
+2025-09-04 20:15:35 - Thread deleted triggered: created_on=2025-08-13 02:57:31.650000+00:00
+2025-09-04 20:15:35 - Player Data Updated triggered: player_id=50349067 old_name=OsKAReQ new_name=OsKAReQ old_state=786 new_state=786 old_furnance_level=77 new_furnance_level=78
+2025-09-04 20:15:36 - Thread deleted triggered: created_on=2025-08-13 02:58:23.370000+00:00
+2025-09-04 20:15:36 - Player Data Updated triggered: player_id=51807757 old_name=ᚠᚢᚾᛁ new_name=ᚠᚢᚾᛁ old_state=786 new_state=786 old_furnance_level=72 new_furnance_level=75
+2025-09-04 20:15:36 - Thread deleted triggered: created_on=2025-08-14 20:10:53.456000+00:00
+2025-09-04 20:15:37 - Thread deleted triggered: created_on=2025-08-14 20:42:28.085000+00:00
+2025-09-04 20:15:37 - Player Data Updated triggered: player_id=87202075 old_name=GodOfJamz new_name=GodOfJamz old_state=786 new_state=786 old_furnance_level=69 new_furnance_level=70
+2025-09-04 20:15:37 - Thread deleted triggered: created_on=2025-08-15 04:03:44.051000+00:00
+2025-09-04 20:15:38 - Thread deleted triggered: created_on=2025-08-15 10:08:43.851000+00:00
+2025-09-04 20:15:38 - Player outside state 786 triggered: player_id=102165193 player_name=Cereal Killer state=804
+2025-09-04 20:15:39 - Player outside state 786 triggered: player_id=102878546 player_name=G3N0 state=804
+2025-09-04 20:15:40 - Player Data Updated triggered: player_id=103481315 old_name=OnizukaGTO new_name=OnizukaGTO old_state=786 new_state=786 old_furnance_level=73 new_furnance_level=74
+2025-09-04 20:15:41 - Player Data Updated triggered: player_id=104513373 old_name=Toastzillaᵗᵃ new_name=Ataline old_state=786 new_state=786 old_furnance_level=70 new_furnance_level=70
+2025-09-04 20:15:41 - Player Data Updated triggered: player_id=104611744 old_name=ᵐᶦˢˢBreadlyKISS new_name=MissKiss old_state=786 new_state=786 old_furnance_level=75 new_furnance_level=75
+2025-09-04 20:15:42 - Player Data Updated triggered: player_id=105168911 old_name=SpiriduŞ new_name=SpiriduŞ old_state=786 new_state=786 old_furnance_level=62 new_furnance_level=64
+2025-09-04 20:15:42 - Player outside state 786 triggered: player_id=105824288 player_name=Blood state=739
+2025-09-04 20:15:42 - Player Data Updated triggered: player_id=106676230 old_name=Lord w7w7 new_name=Lord w7w7 old_state=786 new_state=786 old_furnance_level=58 new_furnance_level=60
+2025-09-04 20:15:44 - RATE_LIMIT triggered: player_id=111045896 retry_after=51 attempt=1
+2025-09-04 20:16:36 - Player outside state 786 triggered: player_id=111045896 player_name=MFZ state=950
+2025-09-04 20:16:37 - Player Data Updated triggered: player_id=112502064 old_name=Lady Lysandra new_name=Lady Lysandra old_state=786 new_state=786 old_furnance_level=76 new_furnance_level=78
+2025-09-04 20:16:38 - Player Data Updated triggered: player_id=113452450 old_name=HomeMouse new_name=HomeMouse old_state=786 new_state=786 old_furnance_level=63 new_furnance_level=65
+2025-09-04 20:16:39 - Player Data Updated triggered: player_id=113813337 old_name=El Yeasto new_name=Knightmare old_state=786 new_state=786 old_furnance_level=79 new_furnance_level=79
+2025-09-04 20:16:40 - Player Data Updated triggered: player_id=113992206 old_name=FranzHermann new_name=FranzHermann old_state=786 new_state=786 old_furnance_level=74 new_furnance_level=75
+2025-09-04 20:16:40 - Player Data Updated triggered: player_id=114124214 old_name=Prom XV new_name=Prom XV old_state=786 new_state=786 old_furnance_level=65 new_furnance_level=67
+2025-09-04 20:16:44 - Player Data Updated triggered: player_id=114857746 old_name=DarkKnightAUT new_name=DarkknightAUT old_state=786 new_state=786 old_furnance_level=80 new_furnance_level=80
+2025-09-04 20:16:44 - Player Data Updated triggered: player_id=114894787 old_name=밤양갱 new_name=밤양갱 old_state=786 new_state=786 old_furnance_level=72 new_furnance_level=73
+2025-09-04 20:16:45 - Player Data Updated triggered: player_id=115090352 old_name=Elf new_name=Elf old_state=786 new_state=786 old_furnance_level=70 new_furnance_level=73
+2025-09-04 20:16:45 - Player Data Updated triggered: player_id=115156647 old_name=Black_Dragon new_name=Black_Dragon old_state=786 new_state=786 old_furnance_level=62 new_furnance_level=64
+2025-09-04 20:16:46 - Player Data Updated triggered: player_id=115238736 old_name=BORKneedNEWstate new_name=BORKborkBORKd old_state=786 new_state=786 old_furnance_level=80 new_furnance_level=80
+2025-09-04 20:16:47 - Player outside state 786 triggered: player_id=115284785 player_name=MONKEY D LUFFY state=931
+2025-09-04 20:16:48 - Player outside state 786 triggered: player_id=115415930 player_name=Mia88ᴰᴵᴼ state=931
+2025-09-04 20:16:48 - RATE_LIMIT triggered: player_id=115451564 retry_after=48 attempt=1
+2025-09-04 20:17:38 - Player Data Updated triggered: player_id=115451564 old_name=11_TONI new_name=11_TONI old_state=786 new_state=786 old_furnance_level=69 new_furnance_level=70
+2025-09-04 20:17:38 - Player Data Updated triggered: player_id=115586561 old_name=Jess⠀ new_name=Jess⠀ old_state=786 new_state=786 old_furnance_level=68 new_furnance_level=70
+2025-09-04 20:17:39 - Player Data Updated triggered: player_id=116068494 old_name=#Lizz new_name=#Lizz old_state=786 new_state=786 old_furnance_level=71 new_furnance_level=73
+2025-09-04 20:17:43 - Player Data Updated triggered: player_id=116418526 old_name=Curly Sue ᵀᴮᴰ new_name=Curly Sue ᵀᴮᴰ old_state=786 new_state=786 old_furnance_level=68 new_furnance_level=69
+2025-09-04 20:17:43 - Player Data Updated triggered: player_id=116549480 old_name=CakeMonster new_name=CakeMonster old_state=786 new_state=786 old_furnance_level=61 new_furnance_level=65
+2025-09-04 20:17:44 - Player Data Updated triggered: player_id=116794789 old_name=Lady Feral new_name=Lady Feral old_state=786 new_state=786 old_furnance_level=69 new_furnance_level=70
+2025-09-04 20:17:45 - Player Data Updated triggered: player_id=116910901 old_name=El Body Part new_name=El xu old_state=786 new_state=786 old_furnance_level=70 new_furnance_level=70
+2025-09-04 20:17:45 - Player Data Updated triggered: player_id=117187275 old_name=Aigorin new_name=Aigorin old_state=786 new_state=786 old_furnance_level=73 new_furnance_level=74
+2025-09-04 20:17:46 - Player Data Updated triggered: player_id=117266386 old_name=GoddessofChaos new_name=GoddessofChaos old_state=786 new_state=786 old_furnance_level=65 new_furnance_level=66
+2025-09-04 20:17:47 - Player Data Updated triggered: player_id=117297141 old_name=NABITaZABIT new_name=NABITaZABIT old_state=786 new_state=786 old_furnance_level=72 new_furnance_level=75
+2025-09-04 20:17:47 - Player Data Updated triggered: player_id=117421795 old_name=Lady۝Coke new_name=Lady۝Coke old_state=786 new_state=786 old_furnance_level=73 new_furnance_level=74
+2025-09-04 20:17:48 - Player outside state 786 triggered: player_id=117688011 player_name=Brontoloneᴰᴵᴼ state=931
+2025-09-04 20:17:48 - Player Data Updated triggered: player_id=119319358 old_name=Poison vs Toast new_name=P O I S O N old_state=786 new_state=786 old_furnance_level=70 new_furnance_level=70
+2025-09-04 20:17:48 - Player Data Updated triggered: player_id=119343790 old_name=LoafOfConnar new_name=Connar old_state=786 new_state=786 old_furnance_level=76 new_furnance_level=77
+2025-09-04 20:17:48 - Player Data Updated triggered: player_id=119376384 old_name=๑Raftel๑ new_name=Raftel old_state=786 new_state=786 old_furnance_level=66 new_furnance_level=68
+2025-09-04 20:17:49 - Player Data Updated triggered: player_id=123466994 old_name=Sky Reacher new_name=Sky Reacher old_state=786 new_state=786 old_furnance_level=69 new_furnance_level=70
+2025-09-04 20:17:50 - RATE_LIMIT triggered: player_id=130474399 retry_after=47 attempt=1
+2025-09-04 20:18:38 - Player Data Updated triggered: player_id=131991290 old_name=FeathGoWith Bork new_name=Feath old_state=786 new_state=786 old_furnance_level=63 new_furnance_level=65
+2025-09-04 20:18:40 - Player Data Updated triggered: player_id=159506970 old_name=GOD_GDʳᵃᶠᵗ new_name=Mini_ʳᵃᶠᵗᵉˡ old_state=786 new_state=786 old_furnance_level=50 new_furnance_level=50
+2025-09-04 20:18:40 - Player Data Updated triggered: player_id=219503595 old_name=Allgumsnoteeth new_name=Big Landi old_state=786 new_state=786 old_furnance_level=30 new_furnance_level=31
+2025-09-04 20:18:40 - Player Data Updated triggered: player_id=314015520 old_name=Cream'D on BORKd new_name=LIZARD old_state=786 new_state=786 old_furnance_level=60 new_furnance_level=60
+2025-09-07 10:40:29 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-09-07 10:40:33 - Player Data Updated triggered: player_id=87202075 old_name=GodOfJamz new_name=FaunoJamz old_state=786 new_state=786 old_furnance_level=70 new_furnance_level=70
+2025-09-07 10:40:34 - Player Data Updated triggered: player_id=101826069 old_name=foxxyᵀᴮᴰ new_name=ahri~ᶠᵒˣˣʸ old_state=786 new_state=786 old_furnance_level=65 new_furnance_level=65
+2025-09-07 10:40:36 - Player outside state 786 triggered: player_id=102165193 player_name=Cereal Killer state=804
+2025-09-07 10:40:38 - Player outside state 786 triggered: player_id=102878546 player_name=G3N0 state=804
+2025-09-07 10:40:39 - Player Data Updated triggered: player_id=104513373 old_name=Ataline new_name=Ellanaᵗᵃ old_state=786 new_state=786 old_furnance_level=70 new_furnance_level=70
+2025-09-07 10:40:40 - Player Data Updated triggered: player_id=105168911 old_name=SpiriduŞ new_name=SpiriduŞ old_state=786 new_state=786 old_furnance_level=64 new_furnance_level=65
+2025-09-07 10:40:40 - Player outside state 786 triggered: player_id=105824288 player_name=Blood state=739
+2025-09-07 10:40:41 - RATE_LIMIT triggered: player_id=111045896 retry_after=50 attempt=1
+2025-09-07 10:41:32 - Player outside state 786 triggered: player_id=111045896 player_name=MFZ state=950
+2025-09-07 10:41:35 - Player Data Updated triggered: player_id=113813337 old_name=Knightmare new_name=Grandpa Joe old_state=786 new_state=786 old_furnance_level=79 new_furnance_level=79
+2025-09-07 10:41:38 - Player Data Updated triggered: player_id=115045585 old_name=Kahiau new_name=Rumi old_state=786 new_state=786 old_furnance_level=75 new_furnance_level=75
+2025-09-07 10:41:38 - Player Data Updated triggered: player_id=115090352 old_name=Elf new_name=Elf old_state=786 new_state=786 old_furnance_level=73 new_furnance_level=74
+2025-09-07 10:41:39 - Player outside state 786 triggered: player_id=115284785 player_name=MONKEY D LUFFY state=931
+2025-09-07 10:41:40 - Player outside state 786 triggered: player_id=115415930 player_name=Mia88ᴰᴵᴼ state=931
+2025-09-07 10:41:41 - RATE_LIMIT triggered: player_id=115451564 retry_after=51 attempt=1
+2025-09-07 10:42:36 - Player Data Updated triggered: player_id=116828054 old_name=「вσиєs」 new_name=「ᴇᴍɪʟʏ」 old_state=786 new_state=786 old_furnance_level=65 new_furnance_level=65
+2025-09-07 10:42:36 - Player Data Updated triggered: player_id=116910901 old_name=El xu new_name=El sa old_state=786 new_state=786 old_furnance_level=70 new_furnance_level=70
+2025-09-07 10:42:38 - Player Data Updated triggered: player_id=117421795 old_name=Lady۝Coke new_name=Beatrix Kiddo old_state=786 new_state=786 old_furnance_level=74 new_furnance_level=74
+2025-09-07 10:42:38 - Player outside state 786 triggered: player_id=117688011 player_name=Brontoloneᴰᴵᴼ state=931
+2025-09-07 10:42:39 - Player Data Updated triggered: player_id=119319358 old_name=P O I S O N new_name=Clarice Starling old_state=786 new_state=786 old_furnance_level=70 new_furnance_level=70
+2025-09-07 10:42:42 - RATE_LIMIT triggered: player_id=130474399 retry_after=51 attempt=1
+2025-09-07 10:43:34 - Player Data Updated triggered: player_id=131991290 old_name=Feath new_name=Nod ᶠᵉᵉᶠ old_state=786 new_state=786 old_furnance_level=65 new_furnance_level=65
+2025-09-07 10:43:35 - Player Data Updated triggered: player_id=134895827 old_name=「νισιєт」 new_name=「ᴊᴀᴄᴋ」 old_state=786 new_state=786 old_furnance_level=65 new_furnance_level=65
+2025-09-07 10:43:35 - Player Data Updated triggered: player_id=149811443 old_name=Shewa new_name=S_Wednesday old_state=786 new_state=786 old_furnance_level=65 new_furnance_level=65
+2025-09-07 10:43:36 - Player Data Updated triggered: player_id=314015520 old_name=LIZARD new_name=Azrael old_state=786 new_state=786 old_furnance_level=60 new_furnance_level=60
+2025-09-14 07:49:22 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-09-14 07:49:22 - Thread deleted triggered: created_on=2025-09-05 02:18:48.431000+00:00
+2025-09-14 07:49:24 - Player Data Updated triggered: player_id=51807757 old_name=ᚠᚢᚾᛁ new_name=Sandor old_state=786 new_state=786 old_furnance_level=75 new_furnance_level=75
+2025-09-14 07:49:24 - Player Data Updated triggered: player_id=51854004 old_name=Noone new_name=A girl old_state=786 new_state=786 old_furnance_level=75 new_furnance_level=75
+2025-09-14 07:49:26 - Player Data Updated triggered: player_id=101826069 old_name=ahri~ᶠᵒˣˣʸ new_name=ahri~ᶠᵒˣˣʸ old_state=786 new_state=786 old_furnance_level=65 new_furnance_level=68
+2025-09-14 07:49:26 - Player outside state 786 triggered: player_id=102165193 player_name=Cereal Killer state=804
+2025-09-14 07:49:27 - Player Data Updated triggered: player_id=102235744 old_name=Šefica new_name=Šefica old_state=786 new_state=786 old_furnance_level=77 new_furnance_level=79
+2025-09-14 07:49:28 - Player Data Updated triggered: player_id=102334188 old_name=VeNoMᵀᴮᴰ new_name=VeNoMᵀᴮᴰ old_state=786 new_state=786 old_furnance_level=68 new_furnance_level=70
+2025-09-14 07:49:28 - Player outside state 786 triggered: player_id=102878546 player_name=G3N0 state=804
+2025-09-14 07:49:29 - Player Data Updated triggered: player_id=102923783 old_name=Liv new_name=Lorax ʟɪᴠ old_state=786 new_state=786 old_furnance_level=80 new_furnance_level=80
+2025-09-14 07:49:29 - Player Data Updated triggered: player_id=103071627 old_name=KoBBi new_name=KoBBi old_state=786 new_state=786 old_furnance_level=78 new_furnance_level=79
+2025-09-14 07:49:29 - Player Data Updated triggered: player_id=103481315 old_name=OnizukaGTO new_name=OnizukaGTO old_state=786 new_state=786 old_furnance_level=74 new_furnance_level=75
+2025-09-14 07:49:30 - Player Data Updated triggered: player_id=104611744 old_name=MissKiss new_name=DonnieDarko old_state=786 new_state=786 old_furnance_level=75 new_furnance_level=75
+2025-09-14 07:49:30 - Player outside state 786 triggered: player_id=105824288 player_name=Blood state=739
+2025-09-14 07:49:31 - RATE_LIMIT triggered: player_id=111045896 retry_after=52 attempt=1
+2025-09-14 07:50:24 - Player outside state 786 triggered: player_id=111045896 player_name=MFZ state=950
+2025-09-14 07:50:24 - Player Data Updated triggered: player_id=112502064 old_name=Lady Lysandra new_name=Lady Lysandra old_state=786 new_state=786 old_furnance_level=78 new_furnance_level=79
+2025-09-14 07:50:25 - Player Data Updated triggered: player_id=113410877 old_name=MKR new_name=MKR old_state=786 new_state=786 old_furnance_level=76 new_furnance_level=77
+2025-09-14 07:50:26 - Player Data Updated triggered: player_id=113813337 old_name=Grandpa Joe new_name=Knightmare old_state=786 new_state=786 old_furnance_level=79 new_furnance_level=80
+2025-09-14 07:50:26 - Player Data Updated triggered: player_id=114124214 old_name=Prom XV new_name=Prom XV old_state=786 new_state=786 old_furnance_level=67 new_furnance_level=68
+2025-09-14 07:50:28 - Player Data Updated triggered: player_id=114796074 old_name=sniperwipeR new_name=sniperwipeR old_state=786 new_state=786 old_furnance_level=70 new_furnance_level=73
+2025-09-14 07:50:28 - Player Data Updated triggered: player_id=114857746 old_name=DarkknightAUT new_name=DarkKnightAUT old_state=786 new_state=786 old_furnance_level=80 new_furnance_level=80
+2025-09-14 07:50:28 - Player Data Updated triggered: player_id=114894787 old_name=밤양갱 new_name=밤양갱 old_state=786 new_state=786 old_furnance_level=73 new_furnance_level=74
+2025-09-14 07:50:29 - Player Data Updated triggered: player_id=115045585 old_name=Rumi new_name=Kahiau old_state=786 new_state=786 old_furnance_level=75 new_furnance_level=76
+2025-09-14 07:50:29 - Player Data Updated triggered: player_id=115090352 old_name=Elf new_name=Elf old_state=786 new_state=786 old_furnance_level=74 new_furnance_level=75
+2025-09-14 07:50:29 - Player Data Updated triggered: player_id=115218662 old_name=nutty new_name=nutty old_state=786 new_state=786 old_furnance_level=70 new_furnance_level=71
+2025-09-14 07:50:30 - Player outside state 786 triggered: player_id=115284785 player_name=MONKEY D LUFFY state=931
+2025-09-14 07:50:30 - Player Data Updated triggered: player_id=115402136 old_name=SaM D new_name=Cherno Alpha D old_state=786 new_state=786 old_furnance_level=61 new_furnance_level=63
+2025-09-14 07:50:31 - Player outside state 786 triggered: player_id=115415930 player_name=Mia88ᴰᴵᴼ state=931
+2025-09-14 07:50:31 - RATE_LIMIT triggered: player_id=115451564 retry_after=53 attempt=1
+2025-09-14 07:51:26 - Player Data Updated triggered: player_id=116068494 old_name=#Lizz new_name=#Lizz old_state=786 new_state=786 old_furnance_level=73 new_furnance_level=75
+2025-09-14 07:51:27 - Player Data Updated triggered: player_id=116307109 old_name=Baru new_name=Baru old_state=786 new_state=786 old_furnance_level=70 new_furnance_level=72
+2025-09-14 07:51:28 - Player Data Updated triggered: player_id=116397865 old_name=Roxanne new_name=Roxanne old_state=786 new_state=786 old_furnance_level=70 new_furnance_level=72
+2025-09-14 07:51:28 - Player Data Updated triggered: player_id=116418526 old_name=Curly Sue ᵀᴮᴰ new_name=Curly Sue ᵀᴮᴰ old_state=786 new_state=786 old_furnance_level=69 new_furnance_level=70
+2025-09-14 07:51:29 - Player Data Updated triggered: player_id=116794789 old_name=Lady Feral new_name=Feral Jandice old_state=786 new_state=786 old_furnance_level=70 new_furnance_level=70
+2025-09-14 07:51:29 - Player Data Updated triggered: player_id=116828054 old_name=「ᴇᴍɪʟʏ」 new_name=「вσиєꜱ」 old_state=786 new_state=786 old_furnance_level=65 new_furnance_level=65
+2025-09-14 07:51:30 - Player Data Updated triggered: player_id=117135108 old_name=Reina new_name=lord117135108 old_state=786 new_state=786 old_furnance_level=70 new_furnance_level=70
+2025-09-14 07:51:30 - Player Data Updated triggered: player_id=117187275 old_name=Aigorin new_name=Aigorin old_state=786 new_state=786 old_furnance_level=74 new_furnance_level=75
+2025-09-14 07:51:30 - Player Data Updated triggered: player_id=117266386 old_name=GoddessofChaos new_name=GoddessofChaos old_state=786 new_state=786 old_furnance_level=66 new_furnance_level=67
+2025-09-14 07:51:31 - Player Data Updated triggered: player_id=117281114 old_name=Reissmann new_name=Reissmann old_state=786 new_state=786 old_furnance_level=61 new_furnance_level=62
+2025-09-14 07:51:32 - Player Data Updated triggered: player_id=117397423 old_name=Serenity new_name=Serenity old_state=786 new_state=786 old_furnance_level=74 new_furnance_level=75
+2025-09-14 07:51:33 - Player Data Updated triggered: player_id=117421795 old_name=Beatrix Kiddo new_name=Lady۝Coke old_state=786 new_state=786 old_furnance_level=74 new_furnance_level=75
+2025-09-14 07:51:33 - Player outside state 786 triggered: player_id=117688011 player_name=Brontoloneᴰᴵᴼ state=931
+2025-09-14 07:51:34 - Player Data Updated triggered: player_id=117770849 old_name=Pulver new_name=Ripley old_state=786 new_state=786 old_furnance_level=70 new_furnance_level=70
+2025-09-14 07:51:34 - Player Data Updated triggered: player_id=119319358 old_name=Clarice Starling new_name=P O I S O N old_state=786 new_state=786 old_furnance_level=70 new_furnance_level=70
+2025-09-14 07:51:34 - Player Data Updated triggered: player_id=119343790 old_name=Connar new_name=Connar old_state=786 new_state=786 old_furnance_level=77 new_furnance_level=79
+2025-09-14 07:51:35 - Player Data Updated triggered: player_id=119376384 old_name=Raftel new_name=Raftel old_state=786 new_state=786 old_furnance_level=68 new_furnance_level=70
+2025-09-14 07:51:37 - Player Data Updated triggered: player_id=125986570 old_name=Digz new_name=Digz old_state=786 new_state=786 old_furnance_level=75 new_furnance_level=78
+2025-09-14 07:51:37 - RATE_LIMIT triggered: player_id=130474399 retry_after=48 attempt=1
+2025-09-14 07:52:15 - RATE_LIMIT triggered: player_id=50349067 retry_after=10 attempt=1
+2025-09-14 07:52:27 - Player Data Updated triggered: player_id=130474399 old_name=Mosca new_name=Mosca old_state=786 new_state=786 old_furnance_level=70 new_furnance_level=71
+2025-09-14 07:52:27 - Player Data Updated triggered: player_id=131991290 old_name=Nod ᶠᵉᵉᶠ new_name=ThatsNotAKnife old_state=786 new_state=786 old_furnance_level=65 new_furnance_level=65
+2025-09-14 07:52:28 - Player Data Updated triggered: player_id=134895827 old_name=「ᴊᴀᴄᴋ」 new_name=「νισιєт」 old_state=786 new_state=786 old_furnance_level=65 new_furnance_level=65
+2025-09-14 07:52:28 - Player Data Updated triggered: player_id=149811443 old_name=S_Wednesday new_name=Shewa old_state=786 new_state=786 old_furnance_level=65 new_furnance_level=69
+2025-09-14 07:52:29 - Player Data Updated triggered: player_id=153966828 old_name=Harry Potter 2 new_name=Harry Potter 2 old_state=786 new_state=786 old_furnance_level=65 new_furnance_level=69
+2025-09-14 07:52:30 - Player Data Updated triggered: player_id=219503595 old_name=Big Landi new_name=Big Landi old_state=786 new_state=786 old_furnance_level=31 new_furnance_level=33
+2025-09-14 07:52:30 - Player Data Updated triggered: player_id=314015520 old_name=Azrael new_name=Azrael old_state=786 new_state=786 old_furnance_level=60 new_furnance_level=63
+2025-10-05 15:11:01 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-10-05 15:11:02 - Player Data Updated triggered: player_id=51807757 old_name=Sandor new_name=ᚠᚢᚾᛁ old_state=786 new_state=786 old_furnance_level=75 new_furnance_level=75
+2025-10-05 15:11:02 - Player Data Updated triggered: player_id=51854004 old_name=A girl new_name=Cannon Fodder old_state=786 new_state=786 old_furnance_level=75 new_furnance_level=75
+2025-10-05 15:11:03 - Player Data Updated triggered: player_id=87202075 old_name=FaunoJamz new_name=GodofJamz old_state=786 new_state=786 old_furnance_level=70 new_furnance_level=70
+2025-10-05 15:11:04 - Player Data Updated triggered: player_id=101826069 old_name=ahri~ᶠᵒˣˣʸ new_name=foxxyᵀᴮᴰ old_state=786 new_state=786 old_furnance_level=68 new_furnance_level=69
+2025-10-05 15:11:04 - Player outside state 786 triggered: player_id=102165193 player_name=Cereal Killer state=804
+2025-10-05 15:11:06 - Player outside state 786 triggered: player_id=102878546 player_name=G3N0 state=804
+2025-10-05 15:11:07 - Player Data Updated triggered: player_id=102923783 old_name=Lorax ʟɪᴠ new_name=Liv old_state=786 new_state=786 old_furnance_level=80 new_furnance_level=80
+2025-10-05 15:11:09 - Player Data Updated triggered: player_id=104611744 old_name=DonnieDarko new_name=MissKiss old_state=786 new_state=786 old_furnance_level=75 new_furnance_level=75
+2025-10-05 15:11:09 - Player outside state 786 triggered: player_id=105824288 player_name=black state=739
+2025-10-05 15:11:11 - RATE_LIMIT triggered: player_id=111045896 retry_after=50 attempt=1
+2025-10-05 15:12:03 - Player outside state 786 triggered: player_id=111045896 player_name=MFZ state=950
+2025-10-05 15:12:04 - Player Data Updated triggered: player_id=112502064 old_name=Lady Lysandra new_name=Lady Lysandra old_state=786 new_state=786 old_furnance_level=79 new_furnance_level=80
+2025-10-05 15:12:04 - Player Data Updated triggered: player_id=113410877 old_name=MKR new_name=MKR old_state=786 new_state=786 old_furnance_level=77 new_furnance_level=78
+2025-10-05 15:12:05 - Player Data Updated triggered: player_id=113813337 old_name=Knightmare new_name=Knightyrunt old_state=786 new_state=786 old_furnance_level=80 new_furnance_level=80
+2025-10-05 15:12:07 - Player Data Updated triggered: player_id=114124214 old_name=Prom XV new_name=Prom XV old_state=786 new_state=786 old_furnance_level=68 new_furnance_level=70
+2025-10-05 15:12:07 - Player Data Updated triggered: player_id=114208275 old_name=Khadijah new_name=Khadijah old_state=786 new_state=786 old_furnance_level=60 new_furnance_level=61
+2025-10-05 15:12:08 - Player Data Updated triggered: player_id=114284407 old_name=►Lady Osᴷᴬᴷᴬ new_name=►Lady Osᴷᴬᴷᴬ old_state=786 new_state=786 old_furnance_level=70 new_furnance_level=71
+2025-10-05 15:12:09 - Player Data Updated triggered: player_id=114537746 old_name=MrsFeath new_name=MrsFeath old_state=786 new_state=786 old_furnance_level=60 new_furnance_level=61
+2025-10-05 15:12:10 - Player Data Updated triggered: player_id=115045585 old_name=Kahiau new_name=Kahiau old_state=786 new_state=786 old_furnance_level=76 new_furnance_level=77
+2025-10-05 15:12:12 - Player outside state 786 triggered: player_id=115284785 player_name=SANJII state=1035
+2025-10-05 15:12:12 - Player Data Updated triggered: player_id=115402136 old_name=Cherno Alpha D new_name=ZaMu ᵀᴮD old_state=786 new_state=786 old_furnance_level=63 new_furnance_level=64
+2025-10-05 15:12:13 - Player outside state 786 triggered: player_id=115415930 player_name=Mia88ᴰᴵᴼ state=1035
+2025-10-05 15:12:13 - RATE_LIMIT triggered: player_id=115451564 retry_after=50 attempt=1
+2025-10-05 15:13:04 - Player Data Updated triggered: player_id=116008520 old_name=Butzie new_name=Butzie old_state=786 new_state=786 old_furnance_level=65 new_furnance_level=66
+2025-10-05 15:13:05 - Player Data Updated triggered: player_id=116324053 old_name=S2Love new_name=S2Love old_state=786 new_state=786 old_furnance_level=70 new_furnance_level=72
+2025-10-05 15:13:06 - Player Data Updated triggered: player_id=116794789 old_name=Feral Jandice new_name=Lady Feral old_state=786 new_state=786 old_furnance_level=70 new_furnance_level=70
+2025-10-05 15:13:06 - Player Data Updated triggered: player_id=116828054 old_name=「вσиєꜱ」 new_name=「вσиєꜱ」 old_state=786 new_state=786 old_furnance_level=65 new_furnance_level=66
+2025-10-05 15:13:06 - Player Data Updated triggered: player_id=116910901 old_name=El sa new_name=El xu old_state=786 new_state=786 old_furnance_level=70 new_furnance_level=70
+2025-10-05 15:13:07 - Player Data Updated triggered: player_id=117281114 old_name=Reissmann new_name=Reissmann old_state=786 new_state=786 old_furnance_level=62 new_furnance_level=63
+2025-10-05 15:13:09 - Player outside state 786 triggered: player_id=117688011 player_name=Brontoloneᴰᴵᴼ state=1035
+2025-10-05 15:13:10 - Player Data Updated triggered: player_id=119343790 old_name=Connar new_name=Connar old_state=786 new_state=786 old_furnance_level=79 new_furnance_level=80
+2025-10-05 15:13:11 - RATE_LIMIT triggered: player_id=130474399 retry_after=53 attempt=1
+2025-10-05 15:14:05 - Player Data Updated triggered: player_id=131991290 old_name=ThatsNotAKnife new_name=Feef old_state=786 new_state=786 old_furnance_level=65 new_furnance_level=65
+2025-10-05 15:14:06 - Player Data Updated triggered: player_id=149284639 old_name=Bebe new_name=Bebe old_state=786 new_state=786 old_furnance_level=55 new_furnance_level=57
+2025-10-05 15:14:06 - Player Data Updated triggered: player_id=149811443 old_name=Shewa new_name=Shewa old_state=786 new_state=786 old_furnance_level=69 new_furnance_level=70
+2025-10-05 15:14:06 - Player Data Updated triggered: player_id=153966828 old_name=Harry Potter 2 new_name=Harry Potter 2 old_state=786 new_state=786 old_furnance_level=69 new_furnance_level=70
+2025-10-05 15:14:07 - Player Data Updated triggered: player_id=219503595 old_name=Big Landi new_name=Big Landi old_state=786 new_state=786 old_furnance_level=33 new_furnance_level=35
+2025-10-05 15:14:07 - Player Data Updated triggered: player_id=314015520 old_name=Azrael new_name=Kenzuki old_state=786 new_state=786 old_furnance_level=63 new_furnance_level=65
+2025-10-05 15:14:08 - Player Data Updated triggered: player_id=450431955 old_name=MicroBlaise new_name=MicroBlaise old_state=786 new_state=786 old_furnance_level=20 new_furnance_level=21
+2025-10-05 16:22:47 - STARTING DAILY PLAYER UPDATE triggered: 
+2025-10-05 16:22:55 - RATE_LIMIT triggered: player_id=113350675 retry_after=53 attempt=1
